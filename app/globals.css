@@ -1,0 +1,508 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design System tokens (premium-redesign, task 1.1)
+ * -------------------------------------------------
+ * Semantic tokens are runtime CSS custom properties with a light value in
+ * :root and a dark value in .dark. Keep the key sets of the two blocks
+ * identical. Utilities (bg-surface, text-text-primary, bg-accent-gold, ...)
+ * are generated from the `@theme inline` block further down.
+ * Mirror any change in tailwind.config.ts.
+ */
+
+@theme {
+  /* Responsive type scale: fixed steps used by every heading and the body. */
+  --text-xs: clamp(0.75rem, 0.73rem + 0.1vw, 0.8125rem);
+  --text-sm: clamp(0.875rem, 0.85rem + 0.12vw, 0.9375rem);
+  --text-base: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --text-lg: clamp(1.125rem, 1.07rem + 0.28vw, 1.25rem);
+  --text-xl: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --text-2xl: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --text-3xl: clamp(1.875rem, 1.5rem + 1.8vw, 2.75rem);
+  --text-4xl: clamp(2.25rem, 1.7rem + 2.7vw, 3.5rem);
+  --text-5xl: clamp(2.75rem, 1.9rem + 4.2vw, 4.75rem);
+}
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --surface: #f7f4ec; /* Ivory: page background */
+  --surface-raised: #ffffff; /* cards, panels, dropdowns */
+  --surface-muted: #efebdf; /* subtle fills, hover backgrounds */
+  --surface-inverse: #0a0a0a; /* fixed-dark sections (same in both themes) */
+
+  /* Text */
+  --text-primary: #1a1a1a;
+  --text-muted: #55525a;
+  --text-on-inverse: #f2efe6;
+  --text-on-inverse-muted: #b8b4aa;
+
+  /* Accents. Light values are darkened to reach 4.5:1 on Ivory. */
+  --accent-gold: #85630f;
+  --accent-gold-foreground: #ffffff; /* text on a gold fill */
+  --accent-gold-on-inverse: #d4af37; /* gold on fixed-dark sections */
+  --accent-blue: #1a66a6;
+  --accent-blue-on-inverse: #5bb7f0; /* blue on fixed-dark sections */
+
+  /* Status. At least 4.5:1 as text on every surface token and on a 10% tint
+     of itself over them; the foreground reaches 4.5:1 on the solid fill. */
+  --success: #1d6b3a;
+  --success-foreground: #ffffff;
+  --warning: #94460a;
+  --warning-foreground: #ffffff;
+
+  /* Warm supporting surface */
+  --brown: #5a3e2b;
+
+  /* Lines and focus */
+  --border: rgba(26, 26, 26, 0.12);
+  --ring: var(--accent-blue);
+
+  /* Motion */
+  --dur-fast: 160ms;
+  --dur: 240ms;
+  --dur-slow: 420ms;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --reveal-distance: 16px; /* scroll-reveal translate, at most 24px (Requirement 22.2) */
+
+  /* shadcn/ui aliases, driven by the semantic tokens */
+  --background: var(--surface);
+  --foreground: var(--text-primary);
+  --card: var(--surface-raised);
+  --card-foreground: var(--text-primary);
+  --popover: var(--surface-raised);
+  --popover-foreground: var(--text-primary);
+  --primary: var(--accent-gold);
+  --primary-foreground: var(--accent-gold-foreground);
+  --secondary: var(--surface-muted);
+  --secondary-foreground: var(--text-primary);
+  --muted: var(--surface-muted);
+  --muted-foreground: var(--text-muted);
+  --accent: var(--surface-muted);
+  --accent-foreground: var(--text-primary);
+  --destructive: #c10007; /* 4.5:1+ as text on every light surface (axe, Req 26.7) */
+  --destructive-foreground: #ffffff;
+  --input: rgba(26, 26, 26, 0.2);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: var(--surface-raised);
+  --sidebar-foreground: var(--text-primary);
+  --sidebar-primary: var(--accent-gold);
+  --sidebar-primary-foreground: var(--accent-gold-foreground);
+  --sidebar-accent: var(--surface-muted);
+  --sidebar-accent-foreground: var(--text-primary);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+.dark {
+  color-scheme: dark;
+
+  --surface: #121212; /* Charcoal */
+  --surface-raised: #1c1c1e;
+  --surface-muted: #262628;
+  --surface-inverse: #0a0a0a;
+
+  --text-primary: #f2efe6;
+  --text-muted: #b8b4aa;
+  --text-on-inverse: #f2efe6;
+  --text-on-inverse-muted: #b8b4aa;
+
+  /* Dark values are brightened for Charcoal. */
+  --accent-gold: #d4af37;
+  --accent-gold-foreground: #0a0a0a;
+  --accent-gold-on-inverse: #d4af37;
+  --accent-blue: #5bb7f0;
+  --accent-blue-on-inverse: #5bb7f0;
+
+  --success: #5cc98a;
+  --success-foreground: #0a0a0a;
+  --warning: #f0a34a;
+  --warning-foreground: #0a0a0a;
+
+  --brown: #3a281c;
+
+  --border: rgba(242, 239, 230, 0.14);
+  --ring: var(--accent-blue);
+
+  --dur-fast: 160ms;
+  --dur: 240ms;
+  --dur-slow: 420ms;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --reveal-distance: 16px;
+
+  --destructive: #ff6467;
+  --destructive-foreground: #121212;
+  --input: rgba(242, 239, 230, 0.22);
+}
+
+@theme inline {
+  /* Semantic token utilities: bg-surface, text-text-primary, bg-accent-gold, ... */
+  --color-surface: var(--surface);
+  --color-surface-raised: var(--surface-raised);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-inverse: var(--surface-inverse);
+  --color-text-primary: var(--text-primary);
+  --color-text-muted: var(--text-muted);
+  --color-text-on-inverse: var(--text-on-inverse);
+  --color-text-on-inverse-muted: var(--text-on-inverse-muted);
+  --color-accent-gold: var(--accent-gold);
+  --color-accent-gold-foreground: var(--accent-gold-foreground);
+  --color-accent-gold-on-inverse: var(--accent-gold-on-inverse);
+  --color-accent-blue: var(--accent-blue);
+  --color-accent-blue-on-inverse: var(--accent-blue-on-inverse);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-brown: var(--brown);
+
+  /* Typefaces: next/font exposes --font-inter and --font-playfair on <html>. */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), ui-serif, Georgia, serif;
+  --font-heading: var(--font-display);
+
+  /* Motion: ease-premium */
+  --ease-premium: var(--ease);
+
+  /* shadcn/ui colour aliases */
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans;
+  }
+
+  /*
+   * Theme colour transition (Requirements 3.6, 3.7). Surface, text and border
+   * colours fade over --dur (240ms, within the 150 to 300ms range) with
+   * --ease. Under prefers-reduced-motion, --dur is 0ms and the global rule
+   * below sets transition-duration to 0s, so colours change instantly.
+   * Component and utility transitions (layer components/utilities) take
+   * precedence over this base rule.
+   */
+  *,
+  *::before,
+  *::after {
+    transition-property:
+      background-color, border-color, color, fill, stroke, text-decoration-color;
+    transition-duration: var(--dur);
+    transition-timing-function: var(--ease);
+  }
+
+  /* Body: at least 16px, line height 1.6 (Requirement 2.4) */
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.6;
+    transition:
+      background-color var(--dur) var(--ease),
+      color var(--dur) var(--ease);
+  }
+
+  /* Headings use the display face and fixed steps of the type scale */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+
+  h1 {
+    font-size: var(--text-4xl);
+  }
+
+  h2 {
+    font-size: var(--text-3xl);
+  }
+
+  h3 {
+    font-size: var(--text-2xl);
+  }
+
+  h4 {
+    font-size: var(--text-xl);
+  }
+
+  h5 {
+    font-size: var(--text-lg);
+  }
+
+  h6 {
+    font-size: var(--text-base);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  /* Touch-friendly minimum sizes for mobile */
+  .touch-target {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/* Button Effects - Requirements 7.4, 7.5, 7.6, 7.7, 7.8, 7.9 */
+@layer components {
+  /* Primary button styles */
+  .btn-primary {
+    background-color: var(--accent-gold);
+    color: var(--accent-gold-foreground);
+    font-weight: 600;
+    /* Hover animates transform only (22.3); colours fade on theme change (3.6). */
+    transition-property: transform, opacity, filter, background-color, border-color, color;
+    transition-duration: var(--dur-fast);
+    transition-timing-function: var(--ease);
+  }
+
+  .btn-primary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--accent-gold) 30%, transparent);
+  }
+
+  .btn-primary:active {
+    transform: scale(0.98);
+  }
+
+  .btn-primary:focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--ring) 25%, transparent);
+  }
+
+  /* Secondary button styles */
+  .btn-secondary {
+    background-color: transparent;
+    border: 2px solid var(--accent-gold);
+    color: var(--accent-gold);
+    font-weight: 600;
+    /* Hover animates transform only (22.3); colours fade on theme change (3.6). */
+    transition-property: transform, opacity, filter, background-color, border-color, color;
+    transition-duration: var(--dur-fast);
+    transition-timing-function: var(--ease);
+  }
+
+  .btn-secondary:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--accent-gold) 30%, transparent);
+  }
+
+  .btn-secondary:active {
+    transform: scale(0.98);
+  }
+
+  .btn-secondary:focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--ring) 25%, transparent);
+  }
+
+  /* Generic button hover effects for all buttons */
+  button:not(.btn-primary):not(.btn-secondary):hover,
+  [role="button"]:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--accent-gold) 30%, transparent);
+    transition-property: transform, opacity, filter;
+    transition-duration: var(--dur-fast);
+    transition-timing-function: var(--ease);
+  }
+
+  button:not(.btn-primary):not(.btn-secondary):active,
+  [role="button"]:active {
+    transform: scale(0.98);
+  }
+
+  /*
+   * Scroll reveal (Requirements 22.2, 22.3, 22.5), driven by the `Reveal`
+   * island (components/motion/reveal.tsx). Server markup carries no
+   * `data-reveal`, so content is visible without JavaScript. The island sets
+   * `pending` only after mount and only for elements below the fold, then
+   * `shown` when they enter the viewport. Opacity and transform only.
+   * Disabled under prefers-reduced-motion (rule at the end of this file).
+   */
+  [data-reveal="pending"] {
+    opacity: 0;
+    transform: translateY(var(--reveal-distance));
+  }
+
+  [data-reveal="shown"] {
+    opacity: 1;
+    transform: none;
+    transition:
+      opacity var(--dur-slow) var(--ease),
+      transform var(--dur-slow) var(--ease);
+  }
+}
+
+/* Accessibility Utilities */
+@layer utilities {
+  /* Screen reader only - hide visually but keep for screen readers */
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+  }
+
+  /* Show element when focused (for skip links) */
+  .focus\:not-sr-only:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: inherit;
+    margin: inherit;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+  }
+
+  /* Enhanced focus indicators for keyboard navigation (Sky Blue ring) */
+  *:focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Remove default focus outline for mouse users */
+  *:focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  /* High contrast focus for buttons and links */
+  button:focus-visible,
+  a:focus-visible,
+  [role="button"]:focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--ring) 25%, transparent);
+  }
+
+}
+
+/*
+ * Reduced motion (Requirements 2.x / 22.1 / 3.7): zero the motion tokens,
+ * collapse every transition and animation, and disable reveal and parallax.
+ * Animation duration is 0.01ms rather than 0 so animationend still fires.
+ */
+@media (prefers-reduced-motion: reduce) {
+  :root,
+  .dark {
+    --dur-fast: 0ms;
+    --dur: 0ms;
+    --dur-slow: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  /* No hover or press scale (Requirement 22.4). */
+  .btn-primary:hover,
+  .btn-primary:active,
+  .btn-secondary:hover,
+  .btn-secondary:active,
+  button:hover,
+  button:active,
+  [role="button"]:hover,
+  [role="button"]:active {
+    transform: none;
+  }
+
+  .parallax,
+  [data-parallax] {
+    transform: none !important;
+    will-change: auto !important;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  * {
+    border-width: 2px;
+  }
+
+  button,
+  a,
+  [role="button"] {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+}

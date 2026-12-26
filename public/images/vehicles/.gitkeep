@@ -1,0 +1,92 @@
+# Vehicle Images Directory
+
+This directory contains luxury vehicle images for the Hilton-Rides platform.
+
+## Required Images
+
+The seed script references the following vehicle images. Add high-quality images for each vehicle:
+
+### Mercedes-Benz S-Class S500
+- mercedes-s-class-1.jpg (primary - exterior front 3/4 view)
+- mercedes-s-class-2.jpg (interior dashboard)
+- mercedes-s-class-3.jpg (rear seats)
+- mercedes-s-class-4.jpg (exterior side profile)
+
+### BMW 7 Series 750i
+- bmw-7-series-1.jpg (primary - exterior front view)
+- bmw-7-series-2.jpg (interior)
+- bmw-7-series-3.jpg (exterior rear view)
+
+### Range Rover Autobiography
+- range-rover-1.jpg (primary - exterior front 3/4 view)
+- range-rover-2.jpg (interior)
+- range-rover-3.jpg (cargo space)
+- range-rover-4.jpg (exterior action shot)
+
+### Audi A8 L
+- audi-a8-1.jpg (primary - exterior)
+- audi-a8-2.jpg (interior)
+
+### Lexus LS 500
+- lexus-ls-1.jpg (primary - exterior)
+- lexus-ls-2.jpg (interior)
+- lexus-ls-3.jpg (rear seats)
+
+### Cadillac Escalade ESV
+- cadillac-escalade-1.jpg (primary - exterior)
+- cadillac-escalade-2.jpg (interior dashboard)
+- cadillac-escalade-3.jpg (third row seating)
+
+### Mercedes-Maybach GLS 600
+- maybach-gls-1.jpg (primary - exterior)
+- maybach-gls-2.jpg (interior executive seats)
+- maybach-gls-3.jpg (dashboard)
+- maybach-gls-4.jpg (exterior rear view)
+
+### Lincoln Continental Limousine
+- lincoln-limo-1.jpg (primary - exterior full length)
+- lincoln-limo-2.jpg (interior lounge area)
+
+### Genesis G90
+- genesis-g90-1.jpg (primary - exterior)
+- genesis-g90-2.jpg (interior)
+
+### Jaguar XJ Portfolio
+- jaguar-xj-1.jpg (primary - exterior)
+- jaguar-xj-2.jpg (interior)
+
+### Porsche Panamera 4S
+- porsche-panamera-1.jpg (primary - exterior)
+- porsche-panamera-2.jpg (interior)
+- porsche-panamera-3.jpg (exterior action shot)
+
+### Bentley Flying Spur
+- bentley-flying-spur-1.jpg (primary - exterior)
+- bentley-flying-spur-2.jpg (interior craftsmanship)
+- bentley-flying-spur-3.jpg (dashboard)
+- bentley-flying-spur-4.jpg (rear executive seats)
+
+## Image Specifications
+
+- **Format**: JPG or WebP
+- **Dimensions**: Minimum 1920x1080px (Full HD)
+- **Aspect Ratio**: 16:9 for consistency
+- **File Size**: Optimize to under 500KB per image
+- **Quality**: High quality, professional photography
+- **Style**: Clean, luxury aesthetic matching brand colors
+
+## Image Sources
+
+You can obtain placeholder images from:
+1. Official manufacturer websites (with proper licensing)
+2. Stock photo services (Unsplash, Pexels - commercial use)
+3. AI-generated images (Midjourney, DALL-E)
+4. Professional photography (recommended for production)
+
+## Optimization
+
+Before adding images, optimize them using:
+- ImageOptim (Mac)
+- TinyPNG (Web)
+- Sharp (Node.js)
+- Next.js automatic image optimization will handle further optimization

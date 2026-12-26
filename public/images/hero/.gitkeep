@@ -1,0 +1,23 @@
+# Hero Section Images
+
+This directory contains hero section images and videos for the homepage.
+
+## Required Assets
+
+### Hero Background
+- hero-bg-1.jpg - Luxury car on elegant driveway (primary)
+- hero-bg-2.jpg - Night shot of luxury vehicle
+- hero-bg-3.jpg - Interior luxury shot
+- hero-video.mp4 - Optional cinematic video (30-60 seconds)
+
+### Featured Sections
+- why-choose-us-bg.jpg - Background for benefits section
+- how-it-works-bg.jpg - Background for process timeline
+- testimonials-bg.jpg - Background for customer reviews
+
+## Specifications
+
+- **Images**: 1920x1080px minimum, optimized to under 800KB
+- **Video**: 1920x1080px, H.264 codec, under 10MB
+- **Style**: Cinematic, luxury aesthetic with black/gold tones
+- **Overlay**: Images should work well with dark overlay for text readability

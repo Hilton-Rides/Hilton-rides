@@ -1,0 +1,286 @@
+# Implementation Plan: Homepage Luxury Enhancements
+
+## Overview
+
+This implementation plan transforms the Hilton Rides homepage into a more streamlined, functional, and visually stunning experience. The work focuses on seven key areas: removing underperforming sections, implementing a new Vehicle Type Categories section, enhancing the Quick Booking form with full validation, creating a new Luxury Components section, enhancing the CTA section with interactive elements, improving the navbar with scroll effects, and enhancing the hero carousel with full functionality.
+
+All work will be done in `app/page.tsx` and `components/shared/navbar.tsx` using the existing tech stack: Next.js 15, TypeScript, Tailwind CSS v4, Framer Motion, Swiper, and shadcn/ui.
+
+## Tasks
+
+- [x] 1. Install new dependencies
+  - Install react-hook-form, @hookform/resolvers, zod, and fast-check
+  - Verify installations in package.json
+  - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.7_
+
+- [x] 2. Remove underperforming sections
+  - [x] 2.1 Remove StatsSection, FeaturedCarsSection, BrandsSection, and NewsletterSection
+    - Remove component function definitions from app/page.tsx
+    - Remove component calls from HomePage main component
+    - Verify no orphaned imports
+    - Test layout flow and spacing after removal
+    - _Requirements: 4.1, 4.2, 4.3, 4.4, 4.5_
+
+- [x] 3. Checkpoint - Verify clean removal
+  - Ensure all tests pass, ask the user if questions arise.
+
+- [x] 4. Implement Vehicle Type Categories section
+  - [x] 4.1 Create VehicleTypeCategoriesSection component
+    - Define VehicleCategory interface and data array with four categories
+    - Implement responsive grid layout (1/2/4 columns)
+    - Add category cards with icons, titles, and descriptions
+    - Add links to filtered vehicles page
+    - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5_
+  - [x] 4.2 Add Framer Motion animations to categories
+    - Implement fade-in on scroll with stagger effect
+    - Add hover animations (scale, shadow, icon rotation)
+    - Ensure high contrast fonts for both theme modes
+    - _Requirements: 1.6, 1.7, 1.8_
+  - [ ]\* 4.3 Write property test for Vehicle Categories
+    - **Property 1: Vehicle Categories Display Correct Content**
+    - **Validates: Requirements 1.1, 1.2, 1.3, 1.4, 1.5**
+  - [ ]\* 4.4 Write unit tests for Vehicle Categories section
+    - Test four categories render with correct titles
+    - Test descriptions match requirements
+    - Test links navigate to correct URLs
+    - Test hover effects apply correct classes
+    - Test theme mode compatibility
+
+- [x] 5. Enhance Quick Booking section with validation
+  - [x] 5.1 Set up form validation infrastructure
+    - Create Zod validation schema for booking form
+    - Set up React Hook Form integration
+    - Define BookingFormData and BookingFormErrors interfaces
+    - _Requirements: 5.1, 5.2, 5.7_
+  - [x] 5.2 Implement date validation logic
+    - Add pickup date validation (today or future)
+    - Add return date validation (after pickup date)
+    - Implement real-time validation with error messages
+    - _Requirements: 5.1, 5.2_
+  - [x] 5.3 Implement vehicle type selection
+    - Update vehicle type selection to use form state
+    - Add visual feedback for selected type
+    - _Requirements: 5.3_
+  - [x] 5.4 Implement form submission and navigation
+    - Add form submit handler
+    - Navigate to /vehicles with query parameters
+    - Format: /vehicles?pickup=YYYY-MM-DD&return=YYYY-MM-DD&type=sedan
+    - _Requirements: 5.4_
+  - [x] 5.5 Add Framer Motion animations to form
+    - Add form field focus animations
+    - Add error message slide-in animations
+    - Add button hover and press effects
+    - Add vehicle type card selection animation
+    - _Requirements: 5.5, 5.6_
+  - [ ]\* 5.6 Write property tests for booking validation
+    - **Property 7: Pickup Date Validation**
+    - **Validates: Requirements 5.1**
+  - [ ]\* 5.7 Write property test for return date validation
+    - **Property 8: Return Date After Pickup Validation**
+    - **Validates: Requirements 5.2**
+  - [ ]\* 5.8 Write property test for vehicle type selection
+    - **Property 9: Vehicle Type Selection Updates State**
+    - **Validates: Requirements 5.3**
+  - [ ]\* 5.9 Write property test for form submission
+    - **Property 10: Form Submission Navigation**
+    - **Validates: Requirements 5.4**
+  - [ ]\* 5.10 Write property test for form field interactions
+    - **Property 11: Form Field Interaction Feedback**
+    - **Validates: Requirements 5.6**
+  - [ ]\* 5.11 Write property test for validation errors
+    - **Property 12: Invalid Data Displays Errors**
+    - **Validates: Requirements 5.7**
+  - [ ]\* 5.12 Write unit tests for Quick Booking section
+    - Test date inputs update state
+    - Test validation errors display correctly
+    - Test form submission navigates with correct params
+    - Test vehicle type selection works
+    - Test edge cases (empty inputs, boundary dates)
+
+- [x] 6. Checkpoint - Verify booking form functionality
+  - Ensure all tests pass, ask the user if questions arise.
+
+- [x] 7. Create Luxury Components section
+  - [x] 7.1 Create LuxuryComponentsSection component
+    - Define LuxuryComponent interface and data array
+    - Implement responsive grid layout (1/2/3 columns)
+    - Create component cards with icons, titles, descriptions, and features
+    - Add glassmorphism styling with gold borders
+    - _Requirements: 6.1, 6.2, 6.5_
+  - [x] 7.2 Add viewport intersection animations
+    - Implement useInView hook for scroll-triggered animations
+    - Add fade-in and slide-up animations with stagger
+    - Add hover effects (lift, glow, icon pulse)
+    - _Requirements: 6.3, 6.4_
+  - [x] 7.3 Ensure responsive and theme compatibility
+    - Test responsive layout across all breakpoints
+    - Verify theme mode compatibility
+    - _Requirements: 6.6, 6.7_
+  - [ ]\* 7.4 Write property test for viewport intersection
+    - **Property 13: Viewport Intersection Triggers Animations**
+    - **Validates: Requirements 6.4**
+  - [ ]\* 7.5 Write property test for responsive rendering
+    - **Property 14: Responsive Rendering Across Viewports**
+    - **Validates: Requirements 6.6**
+  - [ ]\* 7.6 Write unit tests for Luxury Components section
+    - Test all components render correctly
+    - Test viewport intersection triggers animations
+    - Test responsive layout at different breakpoints
+    - Test theme compatibility
+
+- [x] 8. Enhance CTA section with interactive elements
+  - [x] 8.1 Add interactive elements to CTASection
+    - Add animated sparkle icon with pulse effect
+    - Add floating background particles
+    - Enhance button hover animations
+    - Add gradient background overlay and border glow
+    - _Requirements: 2.1, 2.2_
+  - [x] 8.2 Implement hover interaction animations
+    - Add scale and shadow effects on button hover
+    - Add continuous floating animation for decorative elements
+    - Add staggered text reveal
+    - _Requirements: 2.3_
+  - [x] 8.3 Verify CTA buttons link correctly
+    - Ensure buttons link to /vehicles and /register
+    - Test theme mode compatibility
+    - _Requirements: 2.4, 2.5_
+  - [ ]\* 8.4 Write property test for hover interactions
+    - **Property 2: Hover Interactions Trigger Animations**
+    - **Validates: Requirements 2.3**
+  - [ ]\* 8.5 Write property test for CTA button links
+    - **Property 3: CTA Buttons Link to Booking Flow**
+    - **Validates: Requirements 2.5**
+  - [ ]\* 8.6 Write unit tests for CTA section
+    - Test interactive elements render
+    - Test buttons link to correct pages
+    - Test Framer Motion components present
+    - Test theme switching works
+
+- [x] 9. Enhance Navbar with scroll effects
+  - [x] 9.1 Add scroll event listener to Navbar
+    - Add isScrolled state management
+    - Implement scroll event listener with cleanup
+    - Add scroll position threshold (20px)
+    - _Requirements: 3.2_
+  - [x] 9.2 Implement scroll-based styling changes
+    - Add transparent background when at top
+    - Add glassmorphism background when scrolled
+    - Add smooth transitions between states
+    - Add shadow and border on scroll
+    - _Requirements: 3.2_
+  - [x] 9.3 Enhance navigation item hover effects
+    - Add logo rotation on hover (360deg)
+    - Add navigation link underline slide effect
+    - Add dropdown menu fade and slide
+    - Add mobile menu slide animation
+    - _Requirements: 3.1, 3.3_
+  - [x] 9.4 Ensure theme mode compatibility
+    - Test navbar in both light and dark modes
+    - Verify smooth transitions
+    - _Requirements: 3.4, 3.5_
+  - [ ]\* 9.5 Write property test for scroll state changes
+    - **Property 4: Scroll Triggers Navbar State Changes**
+    - **Validates: Requirements 3.2**
+  - [ ]\* 9.6 Write property test for navigation hover effects
+    - **Property 5: Navigation Item Hover Effects**
+    - **Validates: Requirements 3.3**
+  - [ ]\* 9.7 Write unit tests for Navbar enhancements
+    - Test scroll event updates state
+    - Test mobile menu opens/closes
+    - Test dropdowns work correctly
+    - Test theme toggle functions
+
+- [x] 10. Checkpoint - Verify navbar and CTA enhancements
+  - Ensure all tests pass, ask the user if questions arise.
+
+- [x] 11. Enhance Hero Carousel with full functionality
+  - [x] 11.1 Configure Swiper with autoplay
+    - Update Swiper configuration with autoplay module
+    - Set autoplay delay to 4000ms
+    - Configure disableOnInteraction: false
+    - Add pauseOnMouseEnter: true
+    - _Requirements: 7.5, 7.6_
+  - [x] 11.2 Implement custom navigation controls
+    - Add custom prev/next buttons with ChevronLeft/ChevronRight icons
+    - Add slide counter display (e.g., "1 / 3")
+    - Add hover effects to navigation buttons
+    - Wire buttons to Swiper instance
+    - _Requirements: 7.2, 7.3_
+  - [x] 11.3 Add touch gesture support
+    - Verify Swiper touch gestures enabled
+    - Test swipe left/right navigation on mobile
+    - _Requirements: 7.4_
+  - [x] 11.4 Implement pagination indicators
+    - Configure clickable pagination bullets
+    - Style active bullet with luxury-gold color
+    - Ensure pagination reflects current slide
+    - _Requirements: 7.8_
+  - [x] 11.5 Add Framer Motion enhancements
+    - Add slide content fade-in animations
+    - Add vehicle card hover effects (lift and rotate)
+    - Add floating decorative elements
+    - Ensure 60fps performance
+    - _Requirements: 7.7, 7.9, 7.10_
+  - [ ]\* 11.6 Write property test for carousel navigation
+    - **Property 15: Carousel Navigation Changes Slides**
+    - **Validates: Requirements 7.2, 7.3**
+  - [ ]\* 11.7 Write property test for touch gestures
+    - **Property 16: Touch Gestures Navigate Carousel**
+    - **Validates: Requirements 7.4**
+  - [ ]\* 11.8 Write property test for autoplay
+    - **Property 17: Autoplay Advances Slides**
+    - **Validates: Requirements 7.5**
+  - [ ]\* 11.9 Write property test for autoplay pause
+    - **Property 18: Interaction Pauses Autoplay**
+    - **Validates: Requirements 7.6**
+  - [ ]\* 11.10 Write property test for pagination
+    - **Property 19: Pagination Reflects Current Slide**
+    - **Validates: Requirements 7.8**
+  - [ ]\* 11.11 Write property test for card hover effects
+    - **Property 20: Carousel Card Hover Effects**
+    - **Validates: Requirements 7.9**
+  - [ ]\* 11.12 Write unit tests for Hero Carousel
+    - Test Swiper initializes correctly
+    - Test navigation buttons work
+    - Test autoplay starts and pauses
+    - Test pagination updates
+    - Test performance (60fps animations)
+
+- [x] 12. Write consolidated property tests
+  - [x]\* 12.1 Write property test for theme mode compatibility
+    - **Property 21: Theme Mode Compatibility**
+    - **Validates: Requirements 2.4, 3.4, 6.7**
+  - [x]\* 12.2 Write example test for Framer Motion integration
+    - **Property 22: Framer Motion Integration**
+    - **Validates: Requirements 2.2, 3.1, 5.5, 6.3, 7.1, 7.7**
+
+- [x] 13. Final integration and testing
+  - [x] 13.1 Verify all sections integrate properly
+    - Test complete homepage flow
+    - Verify proper spacing between sections
+    - Test responsive layout across all breakpoints
+    - Test theme switching across all sections
+  - [x] 13.2 Performance optimization
+    - Verify animations run at 60fps
+    - Check bundle size impact (< 50KB increase)
+    - Optimize images with Next.js Image component
+    - Test loading performance
+  - [x] 13.3 Accessibility verification
+    - Verify keyboard navigation works
+    - Check focus indicators are visible
+    - Test with screen reader (manual)
+    - Verify color contrast meets WCAG 2.1 AA
+    - Ensure touch targets are minimum 44x44px
+
+- [x] 14. Final checkpoint - Complete verification
+  - Ensure all tests pass, ask the user if questions arise.
+
+## Notes
+
+- Tasks marked with `*` are optional and can be skipped for faster MVP
+- Each task references specific requirements for traceability
+- Checkpoints ensure incremental validation
+- Property tests validate universal correctness properties with minimum 100 iterations
+- Unit tests validate specific examples and edge cases
+- All animations should respect prefers-reduced-motion media query
+- Maintain accessibility standards (WCAG 2.1 AA) throughout implementation

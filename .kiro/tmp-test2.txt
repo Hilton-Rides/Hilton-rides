@@ -1,0 +1,562 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.12 C:/Users/User/Documents/hiltonrides
+
+stderr | components/shared/theme-toggle.test.tsx > ThemeToggle Component > should render a single trigger button
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+
+stderr | __tests__/theme-system.test.tsx > Theme System - System Default > should follow the OS colour scheme by default
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+
+stderr | app/layout.test.tsx > Theme System Configuration > should apply dark mode by default on initial load
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+In HTML, <html> cannot be a child of <div>.
+This will cause a hydration error.
+
+stderr | app/theme-system-integration.test.tsx > Theme System Integration Tests > should configure ThemeProvider to follow the system theme by default
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+In HTML, <html> cannot be a child of <div>.
+This will cause a hydration error.
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > turns opaque past 24px on the home page, hides on scroll down and reveals on scroll up
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > turns opaque past 24px on the home page, hides on scroll down and reveals on scroll up
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > turns opaque past 24px on the home page, hides on scroll down and reveals on scroll up
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > never hides while a dropdown is open
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > never hides while a dropdown is open
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > never hides while a dropdown is open
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 22: Framer Motion Integration > should include Framer Motion components in enhanced sections
+Failed to load featured vehicles: Error: [vitest] No "getVehiclesWithImages" export is defined on the "@/lib/actions/vehicles" mock. Did you forget to return it from "vi.mock"?
+If you need to partially mock a module, you can use "importOriginal" helper inside:
+
+    at VitestMocker.createError (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:62:17)
+    at Object.get (file:///C:/Users/User/Documents/hiltonrides/node_modules/vitest/dist/chunks/startVitestModuleRunner.DB-7oCpn.js:327:16)
+    at loadFeaturedVehicles (C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:52:30)
+    at C:/Users/User/Documents/hiltonrides/app/home-page-content.tsx:62:5
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28656:20)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+    at commitHookEffectListMount (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13748:29)
+    at commitHookPassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:13835:11)
+    at commitPassiveMountOnFiber (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16906:13)
+    at recursivelyTraversePassiveMountEffects (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:16851:13) {
+  codeFrame: 'vi.mock(import("@/lib/actions/vehicles"), async (importOriginal) => {\n' +
+    '  const actual = await importOriginal()\n' +
+    '  return {\n' +
+    '    ...actual,\n' +
+    '    // your mocked methods\n' +
+    '  }\n' +
+    '})'
+}
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > "{Enter}" on the trigger opens the panel and focuses the first item
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | app/typography-button-effects.test.tsx > Typography and Button Effects > Typography Enhancements > should set minimum font size for body text (14px mobile, 16px desktop)
+In HTML, <body> cannot be a child of <div>.
+This will cause a hydration error.
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > " " on the trigger opens the panel and focuses the first item
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > "{ArrowDown}" on the trigger opens the panel and focuses the first item
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > moves focus with ArrowDown, ArrowUp, Home and End
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > Escape closes the panel and returns focus to the trigger
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | lib/actions/__tests__/booking.integration.test.ts > Booking Flow Integration Tests > Booking Cancellation > should still cancel when the cancellation email fails
+Error sending cancellation email: Error: smtp down
+    at C:/Users/User/Documents/hiltonrides/lib/actions/__tests__/booking.integration.test.ts:487:53
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2272:10)
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2956:64
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > Tab out of the panel closes it
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | lib/actions/__tests__/auth.integration.test.ts > Authentication Flow Integration Tests > Login Flow > should authenticate user with valid credentials
+Unexpected error linking guest bookings: Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at linkGuestBookingsToUser (C:/Users/User/Documents/hiltonrides/lib/guest/link.ts:17:22)
+    at Module.signIn (C:/Users/User/Documents/hiltonrides/lib/actions/auth.ts:160:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async C:/Users/User/Documents/hiltonrides/lib/actions/__tests__/auth.integration.test.ts:221:22
+    at async file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+
+stderr | lib/actions/__tests__/auth.integration.test.ts > Authentication Flow Integration Tests > Login Flow > should send staff users to the admin area
+Unexpected error linking guest bookings: Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at linkGuestBookingsToUser (C:/Users/User/Documents/hiltonrides/lib/guest/link.ts:17:22)
+    at Module.signIn (C:/Users/User/Documents/hiltonrides/lib/actions/auth.ts:160:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async C:/Users/User/Documents/hiltonrides/lib/actions/__tests__/auth.integration.test.ts:242:22
+    at async file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+
+┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should send SMS successfully via Termii
+SMS sent successfully via Termii to +2348012345678
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when phone number is missing
+Invalid SMS options: phone number and message are required
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when message is missing
+Invalid SMS options: phone number and message are required
+┬╖┬╖┬╖┬╖┬╖stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+Retrying SMS send...
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+Failed to send SMS via Termii: { error: 'Failed' }
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Termii API key not configured
+
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+SMS sent successfully via Termii to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+SMS sent successfully on retry to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Retrying SMS send...
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Termii API key not configured
+
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Failed to send SMS on retry to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendBookingConfirmationSMS > should send booking confirmation SMS with correct format
+SMS sent successfully via Termii to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendBookingReminderSMS > should send booking reminder SMS with correct format
+SMS sent successfully via Termii to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendDriverDetailsSMS > should send driver details SMS with correct format
+SMS sent successfully via Termii to +2348012345678
+
+stderr | lib/services/__tests__/analytics.service.test.ts > AnalyticsService > getRevenueTrends > should return empty array when no bookings exist
+Error fetching revenue trends: { message: 'RPC not found' }
+
+stderr | lib/services/__tests__/analytics.service.test.ts > AnalyticsService > getRevenueTrends > should handle date range correctly
+Error fetching revenue trends: { message: 'RPC not found' }
+
+stderr | lib/utils/storage.test.ts > Storage Utilities > deleteVehicleImage > should handle delete errors
+Storage delete error: { message: 'Delete failed' }
+
+┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖
+
+ Test Files  48 passed (48)
+      Tests  432 passed (432)
+   Start at  15:17:15
+   Duration  99.78s (transform 10.65s, setup 28.17s, import 235.99s, tests 96.67s, environment 210.82s)
+

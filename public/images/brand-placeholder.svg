@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img" aria-label="Hilton-Rides vehicle image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1a12"/>
+      <stop offset="1" stop-color="#121212"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <g fill="none" stroke="#C9A227" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" transform="translate(400 330)">
+    <path d="M60 280h680M100 280l40-110c10-30 40-50 70-50h380c30 0 56 16 72 42l70 118"/>
+    <path d="M190 120l50-70c10-14 26-22 42-22h236c16 0 32 8 42 20l60 72"/>
+    <circle cx="220" cy="290" r="48"/>
+    <circle cx="620" cy="290" r="48"/>
+  </g>
+  <text x="800" y="800" text-anchor="middle" font-family="Georgia, serif" font-size="56" fill="#C9A227" letter-spacing="6">HILTON-RIDES</text>
+  <text x="800" y="860" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#F7F4EC" opacity="0.7">Image coming soon</text>
+</svg>

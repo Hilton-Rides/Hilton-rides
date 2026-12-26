@@ -1,0 +1,38 @@
+# Brand Logos
+
+This directory contains brand logos and partner logos.
+
+## Required Logos
+
+### Main Brand
+- hilton-rides-logo.svg - Main Hilton-Rides logo (gold/black)
+- hilton-rides-logo-white.svg - White version for dark backgrounds
+- hilton-rides-icon.svg - Icon only version
+
+### Partner Logos
+- transcorp-hilton-logo.png - Transcorp Hilton Hotel Abuja
+- partner-placeholder.png - Generic partner logo placeholder
+
+### Payment Provider Logos
+- paystack-logo.svg
+- flutterwave-logo.svg
+
+### Vehicle Brand Badges (Optional)
+- mercedes-badge.svg
+- bmw-badge.svg
+- range-rover-badge.svg
+- audi-badge.svg
+- lexus-badge.svg
+- cadillac-badge.svg
+- bentley-badge.svg
+- porsche-badge.svg
+- jaguar-badge.svg
+- genesis-badge.svg
+- lincoln-badge.svg
+
+## Specifications
+
+- **Format**: SVG preferred for scalability, PNG for complex logos
+- **Size**: SVG (any), PNG minimum 512x512px
+- **Background**: Transparent
+- **Colors**: Match brand guidelines

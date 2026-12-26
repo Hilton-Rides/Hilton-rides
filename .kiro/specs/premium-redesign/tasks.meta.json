@@ -1,0 +1,898 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Define tokens and typography": [
+      {
+        "executionId": "7acd45da-f08f-425d-8701-6f31d57fd591",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797832668889
+      },
+      {
+        "executionId": "7acd45da-f08f-425d-8701-6f31d57fd591",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797833422853
+      }
+    ],
+    "1. Design tokens and typography": [
+      {
+        "executionId": "7acd45da-f08f-425d-8701-6f31d57fd591",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797833423039
+      }
+    ],
+    "2.1 Reconfigure `ThemeProvider` to `defaultTheme=\"system\"` with `enableSystem`, keep the `hilton-rides-theme` storage key, and keep `suppressHydrationWarning` only on `<html>`; drive colour transitions from tokens gated by reduced motion": [
+      {
+        "executionId": "76784188-97c1-4057-b86d-ce849a3cc96b",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797833528185
+      },
+      {
+        "executionId": "76784188-97c1-4057-b86d-ce849a3cc96b",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797833626066
+      }
+    ],
+    "2.2 Rebuild `ThemeToggle` as a Light/Dark/System control with sun/moon/monitor icons, a mount-safe initial icon, and an accessible name reflecting the current choice": [
+      {
+        "executionId": "76784188-97c1-4057-b86d-ce849a3cc96b",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797833631859
+      },
+      {
+        "executionId": "76784188-97c1-4057-b86d-ce849a3cc96b",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797833715779
+      }
+    ],
+    "2. Theme system": [
+      {
+        "executionId": "76784188-97c1-4057-b86d-ce849a3cc96b",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797833716007
+      }
+    ],
+    "6.1 Create `lib/nav/config.ts` (typed items, icons, dropdown entries) and rebuild the desktop `Navbar` with token surfaces, scroll-state via `navbarIsOpaque`, active-item `aria-current`, and Radix `DropdownMenu` panels that portal above content": [
+      {
+        "executionId": "789e3838-00bf-41e7-ac7a-0e5c501670ff",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797835297375
+      },
+      {
+        "executionId": "4d2271f9-d83f-4770-b1e7-88cac7122c3f",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797837330868
+      },
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797837811846
+      },
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797838322053
+      },
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797864754202
+      }
+    ],
+    "3.1 Implement `lib/format/locale.ts` (`formatNaira`, `formatDate` with fixed `en-NG`/`Africa/Lagos`) and `lib/theme/scroll-state.ts` (`navbarIsOpaque`)": [
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797837812227
+      },
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797838306959
+      }
+    ],
+    "12.1 Add the About page (`/about`) and the Services page (`/services`) with per-service anchored sections and CTAs, omitting Self-Drive Rental while `self_drive_enabled` is false": [
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797837822416
+      },
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797838307306
+      }
+    ],
+    "6.3 Build the `Mobile_Menu` as a Radix `Dialog` drawer with focus trap, scroll lock, expandable Fleet/Services groups, and close-on-route-change": [
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797864754958
+      }
+    ],
+    "6.2 Make the customer layout an async Server Component that reads the session and staff status and passes `session`/`isStaff`/`unreadCount` to the client `Navbar`; render the `Account_Menu`, sign-out, and the staff notification badge": [
+      {
+        "executionId": "8ce9f1c0-ddf3-4a7f-8601-4d8b8f9e9c04",
+        "chatSessionId": "sess_04ef22cb-5e3f-4ab2-bbf2-69c3dc648d47",
+        "timestamp": 1797864773730
+      },
+      {
+        "executionId": "1acff492-9dfe-4594-8978-9d86ed35bfb0",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797871246949
+      },
+      {
+        "executionId": "1acff492-9dfe-4594-8978-9d86ed35bfb0",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797871463684
+      }
+    ],
+    "3. Pure listing, image and format core": [
+      {
+        "executionId": "19a96bba-5f5e-45b4-909d-7880ea220afa",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797865961329
+      },
+      {
+        "executionId": "19a96bba-5f5e-45b4-909d-7880ea220afa",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797866240390
+      }
+    ],
+    "3.2 Implement `lib/images/resolver.ts` (`resolveImageRef`, `storagePathToPublicUrl`, allow-list) and `lib/images/gallery-set.ts` (`buildGallerySet`, `imageAlt`)": [
+      {
+        "executionId": "19a96bba-5f5e-45b4-909d-7880ea220afa",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797866236893
+      }
+    ],
+    "3.3 Implement `lib/fleet/availability-status.ts` (`classifyAvailability`, window selection) reusing `isBlocking`/`overlaps`": [
+      {
+        "executionId": "19a96bba-5f5e-45b4-909d-7880ea220afa",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797866237609
+      }
+    ],
+    "3.4 Implement `lib/fleet/filter.ts`, `lib/fleet/sort.ts` and `lib/fleet/query.ts` (`matchesFleetFilter`, `legacyTypeToFilter`, `compareForSort`, `parseFleetQuery`, `serializeFleetQuery`, `escapeLikePattern`)": [
+      {
+        "executionId": "19a96bba-5f5e-45b4-909d-7880ea220afa",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797866238997
+      }
+    ],
+    "3.5 Implement card decision helpers `lib/fleet/card.ts` (`cardCta`, `buildSpecList`) and hero selection `lib/fleet/hero.ts` (`selectHeroSlides`)": [
+      {
+        "executionId": "19a96bba-5f5e-45b4-909d-7880ea220afa",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797866239799
+      }
+    ],
+    "3.6 Extend the Phase 1 booking core with `allowedServiceModes` and a sample/self-drive guard in `validateBookingRequest`, and add `self_drive_enabled` to `lib/settings/definitions.ts` (default true)": [
+      {
+        "executionId": "19a96bba-5f5e-45b4-909d-7880ea220afa",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797866240188
+      }
+    ],
+    "4.1 Author `lib/catalogue/sample-data.ts`: typed sample vehicles (Mercedes-Benz, Toyota, Lexus, Tesla, BYD, Changan, Range Rover, Land Rover) with verified specs + per-spec source URLs and up to five Wikimedia images each (view, author, licence, licenceUrl, sourceUrl)": [
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797866362923
+      },
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869048148
+      }
+    ],
+    "4.2 Write migration `020_fleet_redesign.sql`: add `is_sample`/`spec_sources`/`sample_key`, gate the price check on `is_sample`, add image `image_view`/`attribution`, one-primary and no-duplicate-url indexes, insert the `Bus` category, create `vehicle_favourites` with owner-only RLS, and insert `self_drive_enabled`": [
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869056060
+      },
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869176351
+      }
+    ],
+    "4.3 In migration `020`, repair broken legacy `vehicle_images` rows to valid Wikimedia URLs per vehicle and delete rows that cannot be resolved; seed the sample catalogue idempotently from the dataset without touching pre-existing vehicle rows": [
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869182211
+      },
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869744032
+      }
+    ],
+    "4.4 Point `next.config.ts` `images.remotePatterns` at exactly `**.supabase.co` and `upload.wikimedia.org`; add `public/images/brand-placeholder.svg` and the OG/background assets referenced by the layout, removing any reference to a still-missing asset": [
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869184107
+      },
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869744710
+      }
+    ],
+    "4. Data layer and migration 020": [
+      {
+        "executionId": "91fdca59-85d8-4439-82d1-babbe5a4eea3",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797869745222
+      }
+    ],
+    "5.1 Implement `getBatchAvailability(vehicleIds, window, now)` as a single batched query over blocking bookings + maintenance, classifying each vehicle with `classifyAvailability`": [
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870628430
+      },
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870802538
+      }
+    ],
+    "5.3 Implement `getVehicleDetail(slug)` returning the vehicle, resolved Gallery_Set, category, specs, features and public availability intervals for the details page": [
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870630328
+      },
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870803237
+      }
+    ],
+    "5.4 Implement the `toggleFavourite` server action and `getFavourites` loader with owner-only access": [
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870633538
+      },
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870803717
+      }
+    ],
+    "5.2 Implement `getFleetListing(query)` building one Supabase query from `FleetQuery` (filter→SQL, sort→order, escaped search, category join) and attaching batched availability and resolved main images": [
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870809490
+      },
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870922826
+      }
+    ],
+    "5. Server data loaders": [
+      {
+        "executionId": "350dc3ba-3287-4470-aa71-7adccbb87de1",
+        "chatSessionId": "sess_796b3a7f-6aa7-4315-8af1-2e52e3ebe411",
+        "timestamp": 1797870923172
+      }
+    ],
+    "6. Navbar, dropdowns, mobile menu and account menu": [
+      {
+        "executionId": "1acff492-9dfe-4594-8978-9d86ed35bfb0",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797871465686
+      }
+    ],
+    "7. Checkpoint — foundation integrated": [
+      {
+        "executionId": "bbb8cb78-e7b9-47be-92f6-8c16b5f11f4c",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797871517506
+      },
+      {
+        "executionId": "bbb8cb78-e7b9-47be-92f6-8c16b5f11f4c",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797873070718
+      },
+      {
+        "executionId": "d057a037-64c8-4a87-88a4-f0d87f95b91f",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943909497
+      },
+      {
+        "executionId": "465ade12-1dc6-4455-87e0-9a453fd41aad",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797947267230
+      },
+      {
+        "executionId": "8553216c-12c9-4751-a2ea-fb83f90e78b5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797952806128
+      },
+      {
+        "executionId": "90db1d82-13c7-4fff-9aac-d03834ed15ff",
+        "chatSessionId": "sess_67895455-c7e0-4817-bed8-5875582da865",
+        "timestamp": 1797953479021
+      },
+      {
+        "executionId": "90db1d82-13c7-4fff-9aac-d03834ed15ff",
+        "chatSessionId": "sess_67895455-c7e0-4817-bed8-5875582da865",
+        "timestamp": 1797954168652
+      }
+    ],
+    "8.1 Convert `app/page.tsx` to a Server Component that loads featured vehicles, builds slides with `selectHeroSlides` and resolved images, and renders the static brand hero when no slide qualifies": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943341030
+      },
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943376442
+      },
+      {
+        "executionId": "c6304025-1a87-489c-be2b-c3aa705a4c40",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797954660099
+      },
+      {
+        "executionId": "c6304025-1a87-489c-be2b-c3aa705a4c40",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797956228918
+      }
+    ],
+    "8.2 Build the `HeroCarousel` client island on Swiper: first slide active in SSR and client, priority first image + lazy rest, responsive `sizes`, reserved height, View Details/Book Now (or Enquire) links": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943341289
+      },
+      {
+        "executionId": "c6304025-1a87-489c-be2b-c3aa705a4c40",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797956244048
+      },
+      {
+        "executionId": "c6304025-1a87-489c-be2b-c3aa705a4c40",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797956819752
+      }
+    ],
+    "8.3 Implement carousel interaction: 6s autoplay, pause on hover/focus, stop on interaction, reduced-motion disables autoplay/animation, prev/next + pagination controls, keyboard arrows, swipe, labelled region with live announcements": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943341486
+      },
+      {
+        "executionId": "c6304025-1a87-489c-be2b-c3aa705a4c40",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797956833665
+      },
+      {
+        "executionId": "c6304025-1a87-489c-be2b-c3aa705a4c40",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957407514
+      }
+    ],
+    "9.1 Build the shared `VehicleCard` (16:10 image, fields, icon specs via `buildSpecList`, badges, CTA via `cardCta`, favourite toggle, hover scale) with `next/image` error fallback to the placeholder": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943341715
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957736825
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957760126
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797958387647
+      }
+    ],
+    "9.2 Convert `app/(customer)/vehicles/page.tsx` to a Server Component that reads `searchParams`, calls `getFleetListing`, renders cards server-side, shows the result count, and renders the empty State_View with a clear-filters action": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943342006
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957737284
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797958402648
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797978644744
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797979409170
+      }
+    ],
+    "9.3 Build the `FleetControls` client island (filter chips for every Fleet_Filter, sort select, debounced search) that syncs state to the `category`/`sort`/`q` URL params": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943342332
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957737597
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797979448921
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797980938666
+      }
+    ],
+    "9.4 Build the `Fleet_Section` on the homepage reusing `VehicleCard` and the filter set, replacing the three static category tiles and the emoji vehicle-type select": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943342631
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957737817
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797979458186
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797980945677
+      }
+    ],
+    "9.5 Implement the `FavouriteToggle` island (optimistic, rollback+toast on failure, sign-in redirect when unauthenticated) and the dashboard favourites list": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943342799
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957738189
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797981873022
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798006647833
+      }
+    ],
+    "10.1 Convert the details route to a Server Component using `getVehicleDetail`; render name/manufacturer/model/year/category, gallery, rate (or \"Rate on request\"), availability, specs (omitting empties), features/safety/conditions lists, pricing, month calendar and related vehicles": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943343114
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957738348
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797958411288
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797959959277
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797979430283
+      }
+    ],
+    "10.2 Build the `VehicleGallery` island (main viewer + thumbnails, selected `aria-current`, lazy full-screen lightbox, attribution footer, mobile scroll row)": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943343282
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957738565
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797979467087
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797980952704
+      }
+    ],
+    "10.3 Build the details `BookingForm` island: Service_Mode from `allowedServiceModes`, chauffeur-only notice when self-drive is disabled, submit prefilling the existing booking flow": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943343559
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957738794
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797980978993
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797981853423
+      }
+    ],
+    "10.4 Add the sample→live confirmation action (set rate, flag live, audit) gated on `vehicles.update`": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943343742
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957739352
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797979473189
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797980959455
+      }
+    ],
+    "11. Compact luxury CTA and motion": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943343913
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957739526
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798006676931
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798007558832
+      }
+    ],
+    "12.2 Apply the Design_System and shared State_View/modal/form components across the homepage, fleet, details, comparison, booking/payment, confirmation, guest, dashboard, auth, contact, FAQ, how-it-works, why-choose-us, legal, not-found and footer pages, removing inverted `dark:` classes": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943344087
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957739754
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798008273452
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798011565125
+      }
+    ],
+    "12.3 Restyle the Admin_Shell (sidebar, header, tables, forms, cards, status badges, charts) with tokens in both themes": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943344480
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957740070
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798008256273
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798011553589
+      }
+    ],
+    "12.4 Remove the demo files `app/button-effects-demo.tsx` and `app/(customer)/vehicles/[id]/gallery-demo.tsx` from production routes": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943344730
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957740524
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798008261486
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798011559513
+      }
+    ],
+    "12.5 Add metadata, canonical URLs and Open Graph tags to the homepage, fleet, details, About and Services pages; add `Product` structured data to details; include About/Services and non-inactive vehicle slugs in the sitemap": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943344892
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957740762
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798007582504
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798008220055
+      }
+    ],
+    "13. Checkpoint — all pages redesigned and preserved": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943345097
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957741360
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798013553817
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798031165784
+      }
+    ],
+    "14.6 Run the full build, lint, type-check and the existing test suites; fix regressions introduced by the redesign": [
+      {
+        "executionId": "94930fb9-8bef-498d-b365-bdc8750236a5",
+        "chatSessionId": "sess_1949ad1a-4058-4b33-a546-5be8d97a63a8",
+        "timestamp": 1797943345247
+      },
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957741532
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798031210928
+      },
+      {
+        "executionId": "91484392-5d0e-4112-b33c-91874d53479f",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798100242812
+      },
+      {
+        "executionId": "92833b94-d393-4afa-aede-e93d52e986b2",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798131988911
+      },
+      {
+        "executionId": "92833b94-d393-4afa-aede-e93d52e986b2",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798135249704
+      }
+    ],
+    "8. Hero carousel": [
+      {
+        "executionId": "c6304025-1a87-489c-be2b-c3aa705a4c40",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957407894
+      }
+    ],
+    "12.7 Replace the remaining legacy homepage sections: delete `quick-booking-section.tsx`, `luxury-components-section.tsx`, `testimonials-section.tsx`, `vehicle-categories-section.tsx` and `home-cta-section.tsx` from `components/home/`, and rebuild quick booking (Fleet_Filter chips or a labelled select with no emoji, date fields using after-hydration minimums, submitting to `/vehicles` with `category` and pickup/return params), a \"why choose us\" highlights strip and testimonials as token-styled sections, so the homepage is hero → quick booking → Fleet_Section → highlights → testimonials → Luxury_CTA; update or delete legacy homepage tests that assert old copy, old classes or mock `getVehiclesWithImages`": [
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957740999
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798008248037
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798011547539
+      }
+    ],
+    "12.8 Remove the legacy styling layer once no consumer remains: delete the `luxury-*` colour/utility classes from `app/globals.css` and `tailwind.config.ts`, any remaining inverted `dark:` pairs, unused legacy components and their tests, and make `/contact` read the `?vehicle=` parameter to prefill the enquiry": [
+      {
+        "executionId": "627b199c-3a7f-40ea-87dc-25528d7938df",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797957741189
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798011593834
+      },
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798013537677
+      }
+    ],
+    "10. Vehicle details page and gallery": [
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1797981856041
+      }
+    ],
+    "9. Fleet listing and vehicle card": [
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798006648521
+      }
+    ],
+    "12. New pages and page-coverage reskin": [
+      {
+        "executionId": "df7eb334-8a76-475c-a1ba-33f6cf063a43",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798013538348
+      }
+    ],
+    "14. Verification sweeps": [
+      {
+        "executionId": "92833b94-d393-4afa-aede-e93d52e986b2",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798135250191
+      }
+    ],
+    "14.5 Smoke tests: no hardcoded colours or hardcoded vehicle records or emoji icons in components, `suppressHydrationWarning` only on `<html>`, no browser-API/random use during render, and no new carousel/runtime dependency": [
+      {
+        "executionId": "92833b94-d393-4afa-aede-e93d52e986b2",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798135267127
+      },
+      {
+        "executionId": "ff1926c9-ee6e-46c6-9afd-9a3f9ba3c0b8",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798196927803
+      },
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798199262595
+      }
+    ],
+    "14.1 Playwright sweep over every route in Requirement 21.1 in both themes: fail on any hydration console warning": [
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798199282090
+      },
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798201136267
+      }
+    ],
+    "14.2 Playwright axe-core sweep in both themes failing on serious/critical violations; assert one `h1`, landmarks, visible focus and labelled fields per route": [
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798201151052
+      },
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798206260420
+      }
+    ],
+    "14.3 Playwright responsive + layout sweep: no horizontal scroll at 360/390/768/1024/1280/1440, card column counts, 44px touch targets, Luxury_CTA height caps": [
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798206278741
+      },
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798210314056
+      }
+    ],
+    "14.4 Lighthouse mobile slow-4G run on homepage/fleet/details for LCP ≤2.5s, CLS ≤0.1, TBT ≤300ms, and homepage first-load JS ≤250KB": [
+      {
+        "executionId": "4e761986-622e-46e2-b4a3-a560107b13a7",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798210332945
+      },
+      {
+        "executionId": "328258ba-d00a-4dfa-a0ca-4c82b15171c0",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798221549394
+      },
+      {
+        "executionId": "2f4f4489-d940-4565-be9a-0f21918a7fca",
+        "chatSessionId": "sess_0209c7b4-529b-4ff8-a335-811a9a8b2943",
+        "timestamp": 1798222050528
+      }
+    ]
+  }
+}

@@ -1,0 +1,836 @@
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.12 C:/Users/User/Documents/hiltonrides
+
+stderr | __tests__/theme-system.test.tsx > Theme System - System Default > should follow the OS colour scheme by default
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+
+stderr | components/shared/theme-toggle.test.tsx > ThemeToggle Component > should render a single trigger button
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+
+stderr | app/theme-system-integration.test.tsx > Theme System Integration Tests > should configure ThemeProvider to follow the system theme by default
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+In HTML, <html> cannot be a child of <div>.
+This will cause a hydration error.
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+<HomePage> is an async Client Component. Only Server Components can be async at the moment. This error is often caused by accidentally adding `'use client'` to a module that was originally written for the server.
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+A component suspended inside an `act` scope, but the `act` call was not awaited. When testing React components that depend on asynchronous data, you must await the result:
+
+await act(() => ...)
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+A suspended resource finished loading inside a test, but the event was not wrapped in act(...).
+
+When testing, code that resolves suspended data should be wrapped into act(...):
+
+act(() => {
+  /* finish loading suspended data */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 22: Framer Motion Integration > should include Framer Motion components in enhanced sections
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 22: Framer Motion Integration > should include Framer Motion components in enhanced sections
+A suspended resource finished loading inside a test, but the event was not wrapped in act(...).
+
+When testing, code that resolves suspended data should be wrapped into act(...):
+
+act(() => {
+  /* finish loading suspended data */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > turns opaque past 24px on the home page, hides on scroll down and reveals on scroll up
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > turns opaque past 24px on the home page, hides on scroll down and reveals on scroll up
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > turns opaque past 24px on the home page, hides on scroll down and reveals on scroll up
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should apply compact padding classes (Requirement 5.1)
+<HomePage> is an async Client Component. Only Server Components can be async at the moment. This error is often caused by accidentally adding `'use client'` to a module that was originally written for the server.
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > never hides while a dropdown is open
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should apply compact padding classes (Requirement 4.1)
+<HomePage> is an async Client Component. Only Server Components can be async at the moment. This error is often caused by accidentally adding `'use client'` to a module that was originally written for the server.
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should apply compact padding classes (Requirement 5.1)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should apply compact padding classes (Requirement 5.1)
+A component suspended inside an `act` scope, but the `act` call was not awaited. When testing React components that depend on asynchronous data, you must await the result:
+
+await act(() => ...)
+
+stderr | __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should apply compact padding classes (Requirement 4.1)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should apply compact padding classes (Requirement 4.1)
+A component suspended inside an `act` scope, but the `act` call was not awaited. When testing React components that depend on asynchronous data, you must await the result:
+
+await act(() => ...)
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > never hides while a dropdown is open
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > scroll behaviour > never hides while a dropdown is open
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+An update to NavbarBar inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | app/layout.test.tsx > Theme System Configuration > should apply dark mode by default on initial load
+Encountered a script tag while rendering React component. Scripts inside React components are never executed when rendering on the client. Consider using template tag instead (https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template).
+In HTML, <html> cannot be a child of <div>.
+This will cause a hydration error.
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should display all six luxury component cards (Requirement 5.2)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should use single-row grid layout for desktop (Requirement 4.2)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > "{Enter}" on the trigger opens the panel and focuses the first item
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > " " on the trigger opens the panel and focuses the first item
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should maintain all original text content (Requirement 5.3)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should have reduced card padding (Requirement 4.8)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > "{ArrowDown}" on the trigger opens the panel and focuses the first item
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > moves focus with ArrowDown, ArrowUp, Home and End
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > Escape closes the panel and returns focus to the trigger
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | components/shared/navbar.test.tsx > dropdown keyboard behaviour > Tab out of the panel closes it
+An update to DesktopMenu inside a test was not wrapped in act(...).
+
+When testing, code that causes React state updates should be wrapped into act(...):
+
+act(() => {
+  /* fire events that update state */
+});
+/* assert on the output */
+
+This ensures that you're testing the behavior the user would see in the browser. Learn more at https://react.dev/link/wrap-tests-with-act
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should use responsive grid layout (Requirement 5.5)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | app/typography-button-effects.test.tsx > Typography and Button Effects > Typography Enhancements > should set minimum font size for body text (14px mobile, 16px desktop)
+In HTML, <body> cannot be a child of <div>.
+This will cause a hydration error.
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should have reduced gap between cards (Requirement 5.6)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | lib/actions/__tests__/booking.integration.test.ts > Booking Flow Integration Tests > Booking Cancellation > should still cancel when the cancellation email fails
+Error sending cancellation email: Error: smtp down
+    at C:/Users/User/Documents/hiltonrides/lib/actions/__tests__/booking.integration.test.ts:487:53
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2272:10)
+    at file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:2956:64
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should have reduced card padding (Requirement 5.4)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+stderr | lib/actions/__tests__/auth.integration.test.ts > Authentication Flow Integration Tests > Login Flow > should authenticate user with valid credentials
+Unexpected error linking guest bookings: Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at linkGuestBookingsToUser (C:/Users/User/Documents/hiltonrides/lib/guest/link.ts:17:22)
+    at Module.signIn (C:/Users/User/Documents/hiltonrides/lib/actions/auth.ts:160:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async C:/Users/User/Documents/hiltonrides/lib/actions/__tests__/auth.integration.test.ts:221:22
+    at async file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+
+stderr | lib/actions/__tests__/auth.integration.test.ts > Authentication Flow Integration Tests > Login Flow > should send staff users to the admin area
+Unexpected error linking guest bookings: Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at linkGuestBookingsToUser (C:/Users/User/Documents/hiltonrides/lib/guest/link.ts:17:22)
+    at Module.signIn (C:/Users/User/Documents/hiltonrides/lib/actions/auth.ts:160:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async C:/Users/User/Documents/hiltonrides/lib/actions/__tests__/auth.integration.test.ts:242:22
+    at async file:///C:/Users/User/Documents/hiltonrides/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+
+stderr | __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should apply hover effects to cards (Requirement 5.6)
+navbar: session lookup failed; rendering signed out Error: `cookies` was called outside a request scope. Read more: https://nextjs.org/docs/messages/next-dynamic-api-wrong-context
+    at throwForMissingRequestStore (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\app-render\work-unit-async-storage.external.js:63:33)
+    at cookies (C:\Users\User\Documents\hiltonrides\node_modules\next\dist\server\request\cookies.js:119:67)
+    at createClient (C:/Users/User/Documents/hiltonrides/lib/supabase/server.ts:6:29)
+    at readSessionState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:48:28)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:94:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+navbar: could not read self_drive_enabled Error: Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY for the service-role client.
+    at createServiceRoleClient (C:/Users/User/Documents/hiltonrides/lib/supabase/service.ts:17:11)
+    at loadSystemSettings (C:/Users/User/Documents/hiltonrides/lib/settings/server.ts:13:34)
+    at readSelfDriveEnabled (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:32:19)
+    at getNavbarState (C:/Users/User/Documents/hiltonrides/lib/auth/navbar-session.ts:95:7)
+    at HomePage (C:/Users/User/Documents/hiltonrides/app/page.tsx:12:11)
+    at Object.react_stack_bottom_frame (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:28571:20)
+    at renderWithHooks (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:8030:22)
+    at updateFunctionComponent (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:10569:19)
+    at beginWork (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:12205:18)
+    at runWithFiberInDEV (C:\Users\User\Documents\hiltonrides\node_modules\react-dom\cjs\react-dom-client.development.js:1048:13)
+
+┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖xx┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖xx┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖xx┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖xx┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖x┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖x┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖xstdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should send SMS successfully via Termii
+SMS sent successfully via Termii to +2348012345678
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when phone number is missing
+Invalid SMS options: phone number and message are required
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+Retrying SMS send...
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+SMS sent successfully via Termii to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+SMS sent successfully on retry to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Retrying SMS send...
+
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when message is missing
+Invalid SMS options: phone number and message are required
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should retry once on failure
+Failed to send SMS via Termii: { error: 'Failed' }
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Termii API key not configured
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Termii API key not configured
+
+stderr | lib/services/sms.service.test.ts > SMS Service > sendSMS > should return false when API key is not configured
+Failed to send SMS on retry to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendBookingConfirmationSMS > should send booking confirmation SMS with correct format
+SMS sent successfully via Termii to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendBookingReminderSMS > should send booking reminder SMS with correct format
+SMS sent successfully via Termii to +2348012345678
+
+stdout | lib/services/sms.service.test.ts > SMS Service > sendDriverDetailsSMS > should send driver details SMS with correct format
+SMS sent successfully via Termii to +2348012345678
+
+stderr | lib/utils/storage.test.ts > Storage Utilities > deleteVehicleImage > should handle delete errors
+Storage delete error: { message: 'Delete failed' }
+
+stderr | lib/services/__tests__/analytics.service.test.ts > AnalyticsService > getRevenueTrends > should return empty array when no bookings exist
+Error fetching revenue trends: { message: 'RPC not found' }
+
+stderr | lib/services/__tests__/analytics.service.test.ts > AnalyticsService > getRevenueTrends > should handle date range correctly
+Error fetching revenue trends: { message: 'RPC not found' }
+
+┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖x┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖┬╖
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ» Failed Tests 12 ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+
+ FAIL  __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 21: Theme Mode Compatibility > should render all enhanced sections without errors in both theme modes
+Error: Property failed after 1 tests
+{ seed: -1281616065, path: "0", endOnFailure: true }
+Counterexample: ["light"]
+Shrunk 0 time(s)
+
+Hint: Enable verbose mode in order to have the list of all failing values encountered during the run
+ Γ¥» buildError node_modules/fast-check/lib/fast-check.js:2497:16
+ Γ¥» throwIfFailed node_modules/fast-check/lib/fast-check.js:2504:8
+ Γ¥» reportRunDetails node_modules/fast-check/lib/fast-check.js:2520:14
+ Γ¥» Proxy.assert node_modules/fast-check/lib/fast-check.js:2711:53
+ Γ¥» __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx:98:12
+     96|       { timeout: 30000 },
+     97|       () => {
+     98|         fc.assert(
+       |            ^
+     99|           fc.property(themeModeArbitrary(), (themeMode) => {
+    100|             // Set theme mode on document
+
+Caused by: AssertionError: expected null to be truthy
+
+- Expected:
+true
+
++ Received:
+null
+
+ Γ¥» __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx:119:32
+ Γ¥» Property.predicate node_modules/fast-check/lib/fast-check.js:1379:99
+ Γ¥» Property.run node_modules/fast-check/lib/fast-check.js:1348:24
+ Γ¥» propertyExecution node_modules/fast-check/lib/fast-check.js:2589:23
+ Γ¥» run node_modules/fast-check/lib/fast-check.js:2685:91
+ Γ¥» runIt node_modules/fast-check/lib/fast-check.js:2582:15
+ Γ¥» check node_modules/fast-check/lib/fast-check.js:2701:14
+ Γ¥» Proxy.assert node_modules/fast-check/lib/fast-check.js:2706:14
+ Γ¥» __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx:98:12
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/12]ΓÄ»
+
+ FAIL  __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx > Consolidated Property Tests > Property 22: Framer Motion Integration > should include Framer Motion components in enhanced sections
+AssertionError: expected null to be truthy
+
+- Expected:
+true
+
++ Received:
+null
+
+ Γ¥» __tests__/homepage-luxury-enhancements/consolidated-properties.test.tsx:181:26
+    179|       // Verify key animated sections exist
+    180|       const ctaSection = screen.queryByText(/Ready to Experience LuxurΓÇª
+    181|       expect(ctaSection).toBeTruthy();
+       |                          ^
+    182|
+    183|       const quickBookingSection = screen.queryByText(/Quick Booking/i);
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[2/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should apply compact padding classes (Requirement 4.1)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx:32:3
+     30|
+     31| describe("Task 5: Compact Quick Booking Section", () => {
+     32|   it("should apply compact padding classes (Requirement 4.1)", async (ΓÇª
+       |   ^
+     33|     const { container } = render(<HomePage />);
+     34|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[3/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should use single-row grid layout for desktop (Requirement 4.2)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx:55:3
+     53|   });
+     54|
+     55|   it("should use single-row grid layout for desktop (Requirement 4.2)"ΓÇª
+       |   ^
+     56|     const { container } = render(<HomePage />);
+     57|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[4/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx > Task 5: Compact Quick Booking Section > should have reduced card padding (Requirement 4.8)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-5-quick-booking.test.tsx:75:3
+     73|   });
+     74|
+     75|   it("should have reduced card padding (Requirement 4.8)", async () =>ΓÇª
+       |   ^
+     76|     const { container } = render(<HomePage />);
+     77|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[5/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should apply compact padding classes (Requirement 5.1)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx:32:3
+     30|
+     31| describe("Task 6: Compact Luxury Components Section", () => {
+     32|   it("should apply compact padding classes (Requirement 5.1)", async (ΓÇª
+       |   ^
+     33|     const { container } = render(<HomePage />);
+     34|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[6/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should display all six luxury component cards (Requirement 5.2)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx:55:3
+     53|   });
+     54|
+     55|   it("should display all six luxury component cards (Requirement 5.2)"ΓÇª
+       |   ^
+     56|     render(<HomePage />);
+     57|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[7/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should maintain all original text content (Requirement 5.3)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx:75:3
+     73|   });
+     74|
+     75|   it("should maintain all original text content (Requirement 5.3)", asΓÇª
+       |   ^
+     76|     render(<HomePage />);
+     77|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[8/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should use responsive grid layout (Requirement 5.5)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx:113:3
+    111|   });
+    112|
+    113|   it("should use responsive grid layout (Requirement 5.5)", async () =ΓÇª
+       |   ^
+    114|     const { container } = render(<HomePage />);
+    115|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[9/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should have reduced gap between cards (Requirement 5.6)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx:142:3
+    140|   });
+    141|
+    142|   it("should have reduced gap between cards (Requirement 5.6)", async ΓÇª
+       |   ^
+    143|     const { container } = render(<HomePage />);
+    144|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[10/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should have reduced card padding (Requirement 5.4)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx:169:3
+    167|   });
+    168|
+    169|   it("should have reduced card padding (Requirement 5.4)", async () =>ΓÇª
+       |   ^
+    170|     const { container } = render(<HomePage />);
+    171|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[11/12]ΓÄ»
+
+ FAIL  __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx > Task 6: Compact Luxury Components Section > should apply hover effects to cards (Requirement 5.6)
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ Γ¥» __tests__/homepage-admin-enhancements/task-6-luxury-components.test.tsx:198:3
+    196|   });
+    197|
+    198|   it("should apply hover effects to cards (Requirement 5.6)", async ()ΓÇª
+       |   ^
+    199|     const { container } = render(<HomePage />);
+    200|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[12/12]ΓÄ»
+
+
+ Test Files  3 failed | 45 passed (48)
+      Tests  12 failed | 420 passed (432)
+   Start at  14:48:42
+   Duration  89.95s (transform 9.76s, setup 24.10s, import 198.75s, tests 119.27s, environment 190.14s)
+

@@ -1,0 +1,1024 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Access-control data model and migrations": [
+      {
+        "executionId": "6e219157-c4e9-45aa-882a-f8dadba41c71",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797575455406
+      },
+      {
+        "executionId": "6e219157-c4e9-45aa-882a-f8dadba41c71",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797575620768
+      }
+    ],
+    "2.1 Implement `resolvePermissions`, `evaluateRoleChange`, `filterNav` and the permission/role types in `lib/auth/`": [
+      {
+        "executionId": "fef5ed74-f1a0-4e17-bed5-36f8e27adb09",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797575782341
+      },
+      {
+        "executionId": "fef5ed74-f1a0-4e17-bed5-36f8e27adb09",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797575886923
+      }
+    ],
+    "2. Access-control pure core": [
+      {
+        "executionId": "fef5ed74-f1a0-4e17-bed5-36f8e27adb09",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797575887223
+      }
+    ],
+    "3.1 Implement `getEffectivePermissions`, `authorize` and `withPermission` in `lib/auth/`; reimplement `withAdminAuth` on top of `authorize`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576025869
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576045839
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576322631
+      }
+    ],
+    "3.2 Replace every hard-coded `role === \"admin\"` / `role !== \"admin\"` check in `lib/actions/*` and `server-action-wrapper.ts` with a `withPermission` guard": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576026092
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576328684
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576479060
+      }
+    ],
+    "3.3 Build role/permission-aware admin layout guard and permission-filtered admin navigation": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576026245
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576484894
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576659481
+      },
+      {
+        "executionId": "b7aa70bd-5253-4c1b-b848-b8ecf88cf2e8",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578381967
+      },
+      {
+        "executionId": "b7aa70bd-5253-4c1b-b848-b8ecf88cf2e8",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578458491
+      }
+    ],
+    "3.4 Implement role assignment/revocation server actions using `evaluateRoleChange` and the audit logger": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576026600
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576806601
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576906828
+      }
+    ],
+    "4.1 Create migration `005_rls_hardening.sql`: rewrite all policies to use `auth_has_permission`/`auth_is_staff`; restrict the `profiles` update policy so a user cannot change `role`, `loyalty_points` or `loyalty_tier`; block user-session writes to booking price/status/payment columns; enable RLS on every new table": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576026831
+      },
+      {
+        "executionId": "840983ba-5c8b-478c-9a4a-0c9137d97859",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797577250442
+      },
+      {
+        "executionId": "840983ba-5c8b-478c-9a4a-0c9137d97859",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797577401638
+      }
+    ],
+    "5.1 Create `lib/supabase/service.ts` with a `server-only` import exporting `createServiceRoleClient`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576027131
+      },
+      {
+        "executionId": "2121b059-ac51-4ecd-8028-312bf64d1cdc",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797577133086
+      },
+      {
+        "executionId": "2121b059-ac51-4ecd-8028-312bf64d1cdc",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797577196071
+      }
+    ],
+    "6.1 Implement `buildAuditEntry` pure diff helper and the server-side `Audit_Logger` writing `actor_id`, `actor_roles`, action, resource, field diffs and timestamp": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576027385
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576687415
+      },
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576803587
+      }
+    ],
+    "6.2 Create migration `006_audit.sql`: widen `audit_logs` (actor_roles, actor_id, action_type set), block UPDATE/DELETE via policy + trigger, add booking-status and payment-status history triggers": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576027905
+      },
+      {
+        "executionId": "7abdddee-675f-46c0-8ac6-0af89aad23e2",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797577851135
+      },
+      {
+        "executionId": "7abdddee-675f-46c0-8ac6-0af89aad23e2",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578033406
+      },
+      {
+        "executionId": "85a5738b-02fd-4e41-887b-b6795feb0ace",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578507782
+      },
+      {
+        "executionId": "85a5738b-02fd-4e41-887b-b6795feb0ace",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578593983
+      }
+    ],
+    "6.3 Build the audit viewer (filter by actor, resource, action, date) gated on `audit.view`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576028269
+      },
+      {
+        "executionId": "7abdddee-675f-46c0-8ac6-0af89aad23e2",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578040115
+      },
+      {
+        "executionId": "7abdddee-675f-46c0-8ac6-0af89aad23e2",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578205823
+      }
+    ],
+    "7. Checkpoint — access control, RLS and audit integrated": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576028485
+      },
+      {
+        "executionId": "11f3ce96-097f-4719-be97-e4515b8a51fc",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797584103132
+      },
+      {
+        "executionId": "11f3ce96-097f-4719-be97-e4515b8a51fc",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797584829617
+      }
+    ],
+    "8.1 Create migration `007_vehicle_catalog.sql`: `vehicle_categories`, `vehicle_slugs`; add `category_id`, `status`, luggage/fuel/AC/features/chauffeur/self-drive/buffer columns and `current_slug` to `vehicles`; seed the 9 categories; map each existing `type` to a category; backfill `status` from `is_available`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576028801
+      },
+      {
+        "executionId": "59f9d9cc-591a-41e2-97bb-d5ba040c7248",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797586960496
+      }
+    ],
+    "8.2 Implement `slugify` and `uniquifySlug` pure helpers; generate and backfill slugs for existing vehicles into `vehicle_slugs`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576029031
+      },
+      {
+        "executionId": "59f9d9cc-591a-41e2-97bb-d5ba040c7248",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797586966846
+      }
+    ],
+    "9.1 Add `app/fleet/[slug]/page.tsx` canonical details route and `resolveVehicleBySlug`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576029320
+      },
+      {
+        "executionId": "fbd57048-c2a3-456b-863f-78f67556b1a4",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797588194543
+      }
+    ],
+    "9.2 Make `app/vehicles/[id]/page.tsx` return a 308 permanent redirect to the current slug; redirect historical slugs to the current one": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576029587
+      },
+      {
+        "executionId": "fbd57048-c2a3-456b-863f-78f67556b1a4",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797588195318
+      }
+    ],
+    "9.3 Return 404 for unknown slugs and 410 for inactive vehicles; keep inactive vehicles out of public queries": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576029906
+      },
+      {
+        "executionId": "fbd57048-c2a3-456b-863f-78f67556b1a4",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797588196140
+      }
+    ],
+    "10.1 Create migration `008_booking_windows.sql`: add `service_type`, `pickup_at`, `return_at`, generated `occupied_start`/`occupied_end`, locations, flight fields, `payment_plan`, `outstanding_amount`, `hold_expires_at`, `cancellation_reason`, `guest_access_token_hash`, `discount_code_id`; widen `status` to 10 values; replace the whole-date exclusion constraint with the `tstzrange(occupied_start, occupied_end)` GiST constraint over the blocking-status set; add `booking_status_history` and immutable `booking_price_snapshots`; migrate existing bookings to windows (Africa/Lagos default times), mapping statuses and preserving references": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576030131
+      },
+      {
+        "executionId": "3caa25e6-5012-4f33-9c3a-590737dfbedb",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797588357464
+      },
+      {
+        "executionId": "3caa25e6-5012-4f33-9c3a-590737dfbedb",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797590552940
+      }
+    ],
+    "11.1 Implement `validateBookingRequest`, `computeDuration`, `canTransition`/`ALLOWED_TRANSITIONS`, `generateReference` in `lib/booking/`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576030367
+      },
+      {
+        "executionId": "8e3c10da-71df-4a26-8e7e-f73521e3ac55",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797590893601
+      },
+      {
+        "executionId": "8e3c10da-71df-4a26-8e7e-f73521e3ac55",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797590952575
+      }
+    ],
+    "12.1 Implement `occupiedWindow`, `overlaps`, `filterAvailable`, `toCalendarIntervals`; replace whole-date functions with timestamp-aware `getBusyIntervals`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576030600
+      },
+      {
+        "executionId": "bdba597d-2dac-4dc7-853b-89044baddbc7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797591406254
+      },
+      {
+        "executionId": "bdba597d-2dac-4dc7-853b-89044baddbc7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797591590902
+      }
+    ],
+    "12.2 Exclude expired holds in availability queries and wire the vehicle-detail month calendar to `toCalendarIntervals`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576030817
+      },
+      {
+        "executionId": "bdba597d-2dac-4dc7-853b-89044baddbc7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797591603613
+      },
+      {
+        "executionId": "bdba597d-2dac-4dc7-853b-89044baddbc7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797591697699
+      }
+    ],
+    "12.3 Broadcast availability updates on booking/blocked-period changes via Supabase Realtime": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576031058
+      },
+      {
+        "executionId": "bdba597d-2dac-4dc7-853b-89044baddbc7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797591606853
+      },
+      {
+        "executionId": "bdba597d-2dac-4dc7-853b-89044baddbc7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797591698149
+      }
+    ],
+    "13. System settings": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576031241
+      },
+      {
+        "executionId": "d3f47cc9-98f8-4a70-b8e8-edc2a6e3d496",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797592098722
+      },
+      {
+        "executionId": "d3f47cc9-98f8-4a70-b8e8-edc2a6e3d496",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797592268945
+      }
+    ],
+    "14.1 Create migration `010_pricing.sql`: `pricing_rules` (versioned), `discount_codes`, `discount_code_reservations`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576031370
+      },
+      {
+        "executionId": "53ec8a5a-3c99-4125-81ca-e7d63ec51174",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797592540303
+      },
+      {
+        "executionId": "53ec8a5a-3c99-4125-81ca-e7d63ec51174",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797592630172
+      }
+    ],
+    "14.2 Implement `computeQuote`, `selectBaseRate`, `applyPeriodAdjustments`, `applyDiscountCode`, `round2` in `lib/pricing/` (integer kobo)": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576031489
+      },
+      {
+        "executionId": "53ec8a5a-3c99-4125-81ca-e7d63ec51174",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797592636700
+      },
+      {
+        "executionId": "53ec8a5a-3c99-4125-81ca-e7d63ec51174",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797592875261
+      }
+    ],
+    "14.3 Build the pricing-rules and discount-code admin panels (gated on `pricing.manage` / `promotions.manage`) with versioning and audit": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576031723
+      },
+      {
+        "executionId": "53ec8a5a-3c99-4125-81ca-e7d63ec51174",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797592881091
+      },
+      {
+        "executionId": "53ec8a5a-3c99-4125-81ca-e7d63ec51174",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797593122291
+      }
+    ],
+    "15.1 Implement `create_booking_tx` RPC: insert booking + extras + immutable snapshot + discount reservation under the exclusion constraint, all-or-nothing": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576031848
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797593272519
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797593475791
+      }
+    ],
+    "15.2 Rewrite `createBooking` to call `computeQuote` server-side, ignore client amounts, invoke the RPC, and map constraint violations to a \"no longer available\" result with same-category alternatives": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576031990
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797593484329
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797594044273
+      }
+    ],
+    "15.3 Remove the client-callable `confirmBooking` export; implement `transition_booking_tx` with history recording": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576032250
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797593488622
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797594045176
+      }
+    ],
+    "15.4 Implement `/api/cron/expire-holds` and the `Hold_Manager` logic (Pending/Awaiting_Payment past expiry → Cancelled \"hold_expired\"), secured by `CRON_SECRET`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576032407
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797593493120
+      },
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797594046359
+      }
+    ],
+    "16. Checkpoint — booking engine on timed windows": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576032600
+      },
+      {
+        "executionId": "7540d68a-47c0-4839-bfc3-66a010d949b7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797595413403
+      },
+      {
+        "executionId": "7540d68a-47c0-4839-bfc3-66a010d949b7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797595595557
+      }
+    ],
+    "17.1 Create migration `011_payments.sql`: `payments`, `refunds`, `invoices`, `webhook_events` tables with unique keys; migrate existing `guest_info.payment_reference` values into `payments`": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576032841
+      },
+      {
+        "executionId": "4a8790ca-fb02-4b3d-9d19-4d9fc6f0fa0c",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797596028259
+      },
+      {
+        "executionId": "4a8790ca-fb02-4b3d-9d19-4d9fc6f0fa0c",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797596280739
+      }
+    ],
+    "17.2 Rewrite `initializePayment` to read the amount due from the snapshot/payment plan, set Awaiting_Payment, extend the hold, send kobo, and abandon prior unfinished payments": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576033038
+      },
+      {
+        "executionId": "4a8790ca-fb02-4b3d-9d19-4d9fc6f0fa0c",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797596287649
+      },
+      {
+        "executionId": "4a8790ca-fb02-4b3d-9d19-4d9fc6f0fa0c",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797596615115
+      }
+    ],
+    "17.3 Enforce server-only secret-key access and remove any card-data persistence paths": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576033285
+      },
+      {
+        "executionId": "4a8790ca-fb02-4b3d-9d19-4d9fc6f0fa0c",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797596290157
+      },
+      {
+        "executionId": "4a8790ca-fb02-4b3d-9d19-4d9fc6f0fa0c",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797596615589
+      }
+    ],
+    "18.1 Implement `confirm_booking_tx` RPC: confirm booking, award/redeem loyalty, create invoice, all in one transaction": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576033413
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797597980612
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797598202157
+      }
+    ],
+    "18.2 Implement shared `processSuccessfulCharge(reference)` that re-verifies with the provider, checks amount/currency, and calls `confirm_booking_tx` idempotently": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576033535
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797597984222
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797598203002
+      },
+      {
+        "executionId": "3279b964-d3db-4d12-815f-a8eac901a511",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797604831967
+      },
+      {
+        "executionId": "3279b964-d3db-4d12-815f-a8eac901a511",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797605252927
+      }
+    ],
+    "18.3 Rewrite Paystack/Flutterwave webhook routes to use the service-role client, verify signature over raw body, record `webhook_events` by unique key, dedupe, and return correct status codes": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576033764
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797598208578
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797598399925
+      },
+      {
+        "executionId": "5cb69cc8-dace-46dd-bd35-cf21fa0de819",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797599042400
+      },
+      {
+        "executionId": "243730e1-d626-4a93-8da8-78fa8a485407",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797599295242
+      },
+      {
+        "executionId": "243730e1-d626-4a93-8da8-78fa8a485407",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797603698134
+      }
+    ],
+    "18.4 Implement the verified payment callback handler and hold-expired reinstatement/refund logic": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576033899
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797598210932
+      },
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797598400204
+      },
+      {
+        "executionId": "5cb69cc8-dace-46dd-bd35-cf21fa0de819",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797599042756
+      },
+      {
+        "executionId": "243730e1-d626-4a93-8da8-78fa8a485407",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797599297458
+      },
+      {
+        "executionId": "243730e1-d626-4a93-8da8-78fa8a485407",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797603698510
+      },
+      {
+        "executionId": "3279b964-d3db-4d12-815f-a8eac901a511",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797604828658
+      },
+      {
+        "executionId": "3279b964-d3db-4d12-815f-a8eac901a511",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797605253323
+      }
+    ],
+    "19. Reconciliation and failed-payment recovery": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576034021
+      },
+      {
+        "executionId": "71c27e4b-6aea-4462-b9af-4335f682c1f4",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797605406293
+      },
+      {
+        "executionId": "71c27e4b-6aea-4462-b9af-4335f682c1f4",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797606345549
+      }
+    ],
+    "20.1 Implement the `Refund_Service`: create (gated on `refunds.create`), cancellation-tier calculation, over-refund guard, provider submission, status updates, booking → Refunded": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576034141
+      },
+      {
+        "executionId": "b7a0dd28-9831-4221-bf00-dc64b1ea14ed",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797606516195
+      },
+      {
+        "executionId": "63617c84-083f-4775-b40b-04e97c2b96c7",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797606929416
+      },
+      {
+        "executionId": "64a4ac81-bc18-46a6-af11-b81866676bb6",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797607064246
+      },
+      {
+        "executionId": "413c184f-164c-42dc-81a9-b4be0901e245",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797607125742
+      },
+      {
+        "executionId": "413c184f-164c-42dc-81a9-b4be0901e245",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797607499081
+      }
+    ],
+    "20.2 Handle refund webhook events with the Requirement 17 idempotency rules": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576034273
+      },
+      {
+        "executionId": "413c184f-164c-42dc-81a9-b4be0901e245",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797607505441
+      },
+      {
+        "executionId": "413c184f-164c-42dc-81a9-b4be0901e245",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797607594637
+      }
+    ],
+    "21. Invoices and receipts": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576034393
+      },
+      {
+        "executionId": "9870c29a-ed69-438f-852a-a0d479d595a2",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797608083491
+      },
+      {
+        "executionId": "9870c29a-ed69-438f-852a-a0d479d595a2",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797608503147
+      }
+    ],
+    "22. Guest checkout": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576034612
+      },
+      {
+        "executionId": "e22f5dd1-58e7-4c9d-a22f-10bf9ca209ad",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797608807993
+      },
+      {
+        "executionId": "e22f5dd1-58e7-4c9d-a22f-10bf9ca209ad",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797610367413
+      }
+    ],
+    "23. Wire the booking wizard and fleet UI to the new engine": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576034894
+      },
+      {
+        "executionId": "5dabd532-a691-493c-89df-c358458d59d7",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797610557803
+      },
+      {
+        "executionId": "5dabd532-a691-493c-89df-c358458d59d7",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797611232658
+      },
+      {
+        "executionId": "66871bc5-886a-472e-803b-f6692be33dd1",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797611294984
+      },
+      {
+        "executionId": "66871bc5-886a-472e-803b-f6692be33dd1",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797611586048
+      }
+    ],
+    "24.1 Integration test suite: book → pay → webhook confirm → invoice, across Paystack happy path and amount-mismatch path": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576035044
+      },
+      {
+        "executionId": "23a39676-ef66-4113-b2dc-7dc4eaa890e4",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797611631221
+      },
+      {
+        "executionId": "23a39676-ef66-4113-b2dc-7dc4eaa890e4",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797611989624
+      }
+    ],
+    "24.3 Run the full build, lint, type-check and test suites; confirm no hard-coded admin checks, no service-role import in client bundles, and all migrations apply cleanly on a copy of existing data": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576035164
+      },
+      {
+        "executionId": "23a39676-ef66-4113-b2dc-7dc4eaa890e4",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797612000178
+      },
+      {
+        "executionId": "23a39676-ef66-4113-b2dc-7dc4eaa890e4",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797612731441
+      }
+    ],
+    "3. Server-side authorization enforcement": [
+      {
+        "executionId": "3b13b7e6-e1ca-4123-a609-011cdba440db",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797576906957
+      }
+    ],
+    "5. Service-role client": [
+      {
+        "executionId": "2121b059-ac51-4ecd-8028-312bf64d1cdc",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797577196256
+      }
+    ],
+    "4. RLS hardening and privilege-escalation prevention": [
+      {
+        "executionId": "840983ba-5c8b-478c-9a4a-0c9137d97859",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797577401981
+      }
+    ],
+    "6. Audit logging": [
+      {
+        "executionId": "7abdddee-675f-46c0-8ac6-0af89aad23e2",
+        "chatSessionId": "sess_d0c02def-3da8-4503-95d9-4204680b88db",
+        "timestamp": 1797578206095
+      }
+    ],
+    "8. Vehicle categories, statuses and attributes": [
+      {
+        "executionId": "73c78763-0717-463b-9655-08ead63eb1bb",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797585269728
+      },
+      {
+        "executionId": "59f9d9cc-591a-41e2-97bb-d5ba040c7248",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797586083022
+      },
+      {
+        "executionId": "59f9d9cc-591a-41e2-97bb-d5ba040c7248",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797586967091
+      }
+    ],
+    "9. Fleet slug routing": [
+      {
+        "executionId": "fbd57048-c2a3-456b-863f-78f67556b1a4",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797587339528
+      },
+      {
+        "executionId": "fbd57048-c2a3-456b-863f-78f67556b1a4",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797588196315
+      }
+    ],
+    "9.4 Example/edge tests for 308, 404 and 410 slug responses": [
+      {
+        "executionId": "fbd57048-c2a3-456b-863f-78f67556b1a4",
+        "chatSessionId": "sess_9abfa773-a098-4840-b507-b54c869ed85a",
+        "timestamp": 1797588196496
+      }
+    ],
+    "10. Timed booking schema and double-booking constraint": [
+      {
+        "executionId": "3caa25e6-5012-4f33-9c3a-590737dfbedb",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797590553348
+      }
+    ],
+    "11. Booking engine pure core": [
+      {
+        "executionId": "8e3c10da-71df-4a26-8e7e-f73521e3ac55",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797590952964
+      }
+    ],
+    "12. Availability engine": [
+      {
+        "executionId": "bdba597d-2dac-4dc7-853b-89044baddbc7",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797591698358
+      }
+    ],
+    "14. Pricing engine": [
+      {
+        "executionId": "53ec8a5a-3c99-4125-81ca-e7d63ec51174",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797593124718
+      }
+    ],
+    "15. Transactional booking creation and holds": [
+      {
+        "executionId": "1a4c15dd-226d-420e-af51-1dcb2453852e",
+        "chatSessionId": "sess_f0c0bfb7-15dd-48c1-b4ef-5d31f7c31e99",
+        "timestamp": 1797594046633
+      }
+    ],
+    "17. Payment records and initialisation": [
+      {
+        "executionId": "4a8790ca-fb02-4b3d-9d19-4d9fc6f0fa0c",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797596615852
+      }
+    ],
+    "18. Verification, confirmation and idempotent webhooks": [
+      {
+        "executionId": "d5d9c468-c3d0-48a3-bdc1-8449dc3204e8",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797598400409
+      }
+    ],
+    "20. Refunds": [
+      {
+        "executionId": "413c184f-164c-42dc-81a9-b4be0901e245",
+        "chatSessionId": "sess_9ccd91de-50d0-4084-866f-745196005151",
+        "timestamp": 1797607594876
+      }
+    ],
+    "24. Final checkpoint — end-to-end foundation verification": [
+      {
+        "executionId": "23a39676-ef66-4113-b2dc-7dc4eaa890e4",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797612731633
+      }
+    ],
+    "4.2 Integration test: user session cannot change own roles, loyalty, or booking price/status (Supabase local)": [
+      {
+        "executionId": "a0c4ecf9-2245-4004-9563-5b8e6138eb63",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797707484846
+      },
+      {
+        "executionId": "a0c4ecf9-2245-4004-9563-5b8e6138eb63",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797709782935
+      }
+    ],
+    "15.6 Integration test: concurrent overlapping creations commit at most one; failed transactions leave no partial booking": [
+      {
+        "executionId": "a0c4ecf9-2245-4004-9563-5b8e6138eb63",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797709824604
+      },
+      {
+        "executionId": "a0c4ecf9-2245-4004-9563-5b8e6138eb63",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797717415864
+      }
+    ],
+    "18.5 Integration test: callback and webhook racing on the same charge produce exactly one payment, one confirmation and one loyalty award": [
+      {
+        "executionId": "a0c4ecf9-2245-4004-9563-5b8e6138eb63",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797709846169
+      },
+      {
+        "executionId": "a0c4ecf9-2245-4004-9563-5b8e6138eb63",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797717416835
+      }
+    ],
+    "10.2 Integration test: migration preserves every existing booking's reference, status and dates-as-window": [
+      {
+        "executionId": "a0c4ecf9-2245-4004-9563-5b8e6138eb63",
+        "chatSessionId": "sess_61295499-4b30-4132-a043-c21167350ff3",
+        "timestamp": 1797717457909
+      }
+    ]
+  }
+}

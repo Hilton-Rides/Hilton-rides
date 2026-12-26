@@ -1,0 +1,100 @@
+
+> hilton-rides@0.1.0 test:db
+> vitest run --config vitest.db.config.ts
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - ESM syntax in a file loaded as CommonJS (vitest.db.config.ts:1:1). Use a `.mjs` extension or set `"type": "module"` in the closest package.json
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+
+ RUN  v4.1.12 C:/Users/User/Documents/hiltonrides
+
+ Γ¥» lib/db-test/__tests__/migration-preservation.db.test.ts (33 tests | 4 failed) 31420ms
+     ├ù applies the whole migration set in three steps, in plain sorted filename order 8ms
+     ├ù keeps the legacy tables' rows intact: extras, loyalty, profiles, vehicles, drivers, partners, reviews, GPS, tickets, logs, media 5ms
+     ├ù gives every vehicle a category, a status from is_available, and a unique current slug (018) 3ms
+     ├ù applies every migration file to an empty database 4ms
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ» Failed Tests 4 ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»
+
+ FAIL  lib/db-test/__tests__/migration-preservation.db.test.ts > migration preserves legacy bookings (legacy data + upgrade) > applies the whole migration set in three steps, in plain sorted filename order
+AssertionError: expected '020_fleet_redesign.sql' to match /^019_/
+
+- Expected:
+/^019_/
+
++ Received:
+"020_fleet_redesign.sql"
+
+ Γ¥» lib/db-test/__tests__/migration-preservation.db.test.ts:235:32
+    233|     expect(applied004to007.at(-1)).toMatch(/^007_/);
+    234|     expect(appliedRest[0]).toMatch(/^008_booking_windows/);
+    235|     expect(appliedRest.at(-1)).toMatch(/^019_/);
+       |                                ^
+    236|   });
+    237|
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[1/4]ΓÄ»
+
+ FAIL  lib/db-test/__tests__/migration-preservation.db.test.ts > migration preserves legacy bookings (legacy data + upgrade) > keeps the legacy tables' rows intact: extras, loyalty, profiles, vehicles, drivers, partners, reviews, GPS, tickets, logs, media
+AssertionError: vehicle_images -> vehicle_images row count: expected 27 to be 1 // Object.is equality
+
+- Expected
++ Received
+
+- 1
++ 27
+
+ Γ¥» lib/db-test/__tests__/migration-preservation.db.test.ts:456:70
+    454|       const target = RENAMED[t] ?? t;
+    455|       const extra = t === "activity_logs" ? CANCELLED_BY_MIGRATION.lenΓÇª
+    456|       expect(after.get(target)!.size, `${t} -> ${target} row count`).tΓÇª
+       |                                                                      ^
+    457|     }
+    458|     expect(before.get("booking_extras")!.size).toBe(3);
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[2/4]ΓÄ»
+
+ FAIL  lib/db-test/__tests__/migration-preservation.db.test.ts > migration preserves legacy bookings (legacy data + upgrade) > gives every vehicle a category, a status from is_available, and a unique current slug (018)
+AssertionError: expected 13 to be 5 // Object.is equality
+
+- Expected
++ Received
+
+- 5
++ 13
+
+ Γ¥» lib/db-test/__tests__/migration-preservation.db.test.ts:561:24
+    559|        FROM vehicles v LEFT JOIN vehicle_categories c ON c.id = v.cateΓÇª
+    560|     );
+    561|     expect(r.rowCount).toBe(LEGACY_VEHICLES.length);
+       |                        ^
+    562|     for (const v of LEGACY_VEHICLES) {
+    563|       const row = r.rows.find((x) => x.id === vehicleId(v.n))!;
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[3/4]ΓÄ»
+
+ FAIL  lib/db-test/__tests__/migration-preservation.db.test.ts > fresh database (no legacy data) reaches the same schema as the upgraded one > applies every migration file to an empty database
+AssertionError: vehicle_slugs: expected 8 to be +0 // Object.is equality
+
+- Expected
++ Received
+
+- 0
++ 8
+
+ Γ¥» lib/db-test/__tests__/migration-preservation.db.test.ts:653:102
+    651|     // The fresh path also backfills nothing: no slugs, no history, noΓÇª
+    652|     for (const t of ["vehicle_slugs", "booking_status_history", "bookiΓÇª
+    653|       expect((await fresh.query<{ n: number }>(`SELECT count(*)::int AΓÇª
+       |                                                                                                      ^
+    654|     }
+    655|   });
+
+ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»ΓÄ»[4/4]ΓÄ»
+
+
+ Test Files  1 failed | 3 passed (4)
+      Tests  4 failed | 116 passed | 1 expected fail (121)
+   Start at  15:25:26
+   Duration  76.53s (transform 234ms, setup 0ms, import 809ms, tests 74.71s, environment 0ms)
+

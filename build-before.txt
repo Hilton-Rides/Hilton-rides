@@ -1,0 +1,153 @@
+   Γû▓ Next.js 15.5.29
+   - Environments: .env.local
+   - Experiments (use with caution):
+     ┬╖ optimizePackageImports
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully in 29.6s
+   Linting and checking validity of types ...
+
+./app/(admin)/admin/analytics/page.tsx
+123:6  Warning: React Hook useEffect has a missing dependency: 'fetchAnalytics'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(admin)/admin/bookings/page.tsx
+68:6  Warning: React Hook useEffect has a missing dependency: 'fetchBookings'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+77:6  Warning: React Hook useEffect has a missing dependency: 'fetchBookings'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(admin)/admin/customers/page.tsx
+57:6  Warning: React Hook useEffect has a missing dependency: 'fetchCustomers'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+66:6  Warning: React Hook useEffect has a missing dependency: 'fetchCustomers'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(admin)/admin/drivers/page.tsx
+54:6  Warning: React Hook useEffect has a missing dependency: 'fetchDrivers'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+63:6  Warning: React Hook useEffect has a missing dependency: 'fetchDrivers'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(admin)/admin/maintenance/page.tsx
+68:6  Warning: React Hook useEffect has a missing dependency: 'fetchRecords'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(admin)/admin/notifications/page.tsx
+54:6  Warning: React Hook useEffect has a missing dependency: 'fetchNotifications'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(admin)/admin/page.tsx
+82:29  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./app/(admin)/admin/partners/page.tsx
+58:6  Warning: React Hook useEffect has a missing dependency: 'fetchPartners'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+67:6  Warning: React Hook useEffect has a missing dependency: 'fetchPartners'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(admin)/admin/support/page.tsx
+68:6  Warning: React Hook useEffect has a missing dependency: 'fetchTickets'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+77:6  Warning: React Hook useEffect has a missing dependency: 'fetchTickets'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./app/(customer)/faq/page.tsx
+145:14  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+145:30  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./app/(marketing)/legal/cookies/page.tsx
+167:54  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+217:41  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./app/(marketing)/legal/privacy/page.tsx
+35:31  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+35:35  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+35:37  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+35:42  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+35:47  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+35:50  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+56:27  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+238:28  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./app/(marketing)/legal/terms/page.tsx
+51:40  Warning: `'` can be escaped with `&apos;`, `&lsquo;`, `&#39;`, `&rsquo;`.  react/no-unescaped-entities
+
+./components/admin/customer-details-modal.tsx
+40:6  Warning: React Hook useEffect has a missing dependency: 'fetchCustomerDetails'. Either include it or remove the dependency array.  react-hooks/exhaustive-deps
+
+./components/admin/occupancy-heatmap.tsx
+45:18  Warning: The ref value 'chartRef.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'chartRef.current' to a variable inside the effect, and use that variable in the cleanup function.  react-hooks/exhaustive-deps
+
+./components/admin/revenue-chart.tsx
+50:18  Warning: The ref value 'chartRef.current' will likely have changed by the time this effect cleanup function runs. If this ref points to a node rendered by React, copy 'chartRef.current' to a variable inside the effect, and use that variable in the cleanup function.  react-hooks/exhaustive-deps
+
+./components/admin/vehicle-media-upload.test.tsx
+15:5  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/admin/video-upload.tsx
+204:19  Warning: Using `<img>` could result in slower LCP and higher bandwidth. Consider using `<Image />` from `next/image` or a custom image loader to automatically optimize images. This may incur additional usage or cost from your provider. See: https://nextjs.org/docs/messages/no-img-element  @next/next/no-img-element
+
+./components/shared/cookie-consent.tsx
+65:21  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+65:32  Warning: `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`.  react/no-unescaped-entities
+
+info  - Need to disable some ESLint rules? Learn more here: https://nextjs.org/docs/app/api-reference/config/eslint#disabling-rules
+   Collecting page data ...
+   Generating static pages (0/38) ...
+   Generating static pages (9/38) 
+   Generating static pages (18/38) 
+   Generating static pages (28/38) 
+ Γ£ô Generating static pages (38/38)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                                 Size  First Load JS
+Γöî ╞Æ /                                    36.5 kB         288 kB
+Γö£ Γùï /_not-found                            172 B         103 kB
+Γö£ ╞Æ /about                                 169 B         107 kB
+Γö£ ╞Æ /admin                               2.86 kB         118 kB
+Γö£ ╞Æ /admin/activity-log                  6.03 kB         128 kB
+Γö£ ╞Æ /admin/analytics                     80.2 kB         195 kB
+Γö£ ╞Æ /admin/bookings                      6.79 kB         158 kB
+Γö£ ╞Æ /admin/customers                     2.78 kB         157 kB
+Γö£ ╞Æ /admin/discount-codes                6.52 kB         128 kB
+Γö£ ╞Æ /admin/drivers                       5.45 kB         181 kB
+Γö£ ╞Æ /admin/maintenance                   6.71 kB         220 kB
+Γö£ ╞Æ /admin/notifications                 3.17 kB         138 kB
+Γö£ ╞Æ /admin/partners                      6.71 kB         195 kB
+Γö£ ╞Æ /admin/payments                      5.31 kB         127 kB
+Γö£ ╞Æ /admin/pricing                       6.65 kB         128 kB
+Γö£ ╞Æ /admin/settings                      5.36 kB         127 kB
+Γö£ ╞Æ /admin/support                       3.63 kB         158 kB
+Γö£ ╞Æ /admin/vehicles                      8.68 kB         277 kB
+Γö£ ╞Æ /api/cron/expire-holds                 172 B         103 kB
+Γö£ ╞Æ /api/cron/reconcile-payments           172 B         103 kB
+Γö£ ╞Æ /api/guest/booking/[action]            172 B         103 kB
+Γö£ ╞Æ /api/health                            172 B         103 kB
+Γö£ ╞Æ /api/invoices/[id]/pdf                 172 B         103 kB
+Γö£ ╞Æ /api/log-error                         172 B         103 kB
+Γö£ ╞Æ /api/payments/callback                 172 B         103 kB
+Γö£ ╞Æ /api/receipts/[paymentId]/pdf          172 B         103 kB
+Γö£ ╞Æ /api/webhooks/flutterwave              172 B         103 kB
+Γö£ ╞Æ /api/webhooks/paystack                 172 B         103 kB
+Γö£ ╞Æ /auth/callback                         172 B         103 kB
+Γö£ ╞Æ /booking/[vehicleId]                 23.3 kB         286 kB
+Γö£ ╞Æ /booking/confirmation                3.54 kB         119 kB
+Γö£ ╞Æ /booking/payment/[bookingId]         4.85 kB         127 kB
+Γö£ ╞Æ /contact                             3.63 kB         163 kB
+Γö£ ╞Æ /dashboard                           51.2 kB         313 kB
+Γö£ ╞Æ /faq                                  2.6 kB         151 kB
+Γö£ ╞Æ /fleet/[slug]                          142 B         141 kB
+Γö£ ╞Æ /guest/booking                       2.06 kB         118 kB
+Γö£ ╞Æ /how-it-works                        3.17 kB         119 kB
+Γö£ ╞Æ /legal/cookies                        3.6 kB         116 kB
+Γö£ ╞Æ /legal/privacy                       3.87 kB         116 kB
+Γö£ ╞Æ /legal/terms                         3.29 kB         115 kB
+Γö£ ╞Æ /login                               1.45 kB         169 kB
+Γö£ Γùï /register                            1.62 kB         169 kB
+Γö£ Γùï /robots.txt                            172 B         103 kB
+Γö£ ╞Æ /services                              169 B         107 kB
+Γö£ ╞Æ /sitemap.xml                           172 B         103 kB
+Γö£ ╞Æ /vehicles                            4.37 kB         138 kB
+Γö£ ╞Æ /vehicles/[id]                         143 B         141 kB
+Γö£ ╞Æ /vehicles/compare                    4.84 kB         198 kB
+Γöö ╞Æ /why-choose-us                         570 B         107 kB
++ First Load JS shared by all             103 kB
+  Γö£ chunks/1255-d8a1861c775d9bcc.js      46.3 kB
+  Γö£ chunks/4bd1b696-100b9d70ed4e49c1.js  54.2 kB
+  Γöö other shared chunks (total)          2.58 kB
+
+
+╞Æ Middleware                             99.5 kB
+
+Γùï  (Static)   prerendered as static content
+╞Æ  (Dynamic)  server-rendered on demand
+
